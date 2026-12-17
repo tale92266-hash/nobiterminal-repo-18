@@ -93,6 +93,20 @@ MD5sum: 01320cdcb04f21e04978d4ce99c5a465
 SHA1: e756382e614d966cfdc1f492ddb998feab3e43c7
 SHA256: cd247b9ab2b4c9b3baa93dc19d3ebc6d38bd432f7a1b9de20416901c75851944
 
+Package: lua-language-server
+Architecture: aarch64
+Installed-Size: 11428
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 3.19.4-1
+Homepage: https://github.com/sumneko/lua-language-server
+Depends: binutils, libandroid-spawn, libc++
+Description: Sumneko Lua Language Server coded in Lua
+Filename: ./lua-language-server_3.19.4-1_aarch64.deb
+Size: 1739724
+MD5sum: 52c970924a042adffffaafe46a0d181c
+SHA1: 062c768e785b340586fe5550960bd718783e16c1
+SHA256: 673a0f0b1d0979f6a16aaeda3127779b48290e989f78888b9248061fc36dad97
+
 Package: minizinc-static
 Architecture: aarch64
 Installed-Size: 21636

@@ -107,6 +107,21 @@ MD5sum: 52c970924a042adffffaafe46a0d181c
 SHA1: 062c768e785b340586fe5550960bd718783e16c1
 SHA256: 673a0f0b1d0979f6a16aaeda3127779b48290e989f78888b9248061fc36dad97
 
+Package: lux-cli
+Architecture: aarch64
+Installed-Size: 36372
+Maintainer: @termux
+Version: 0.55.10-1
+Homepage: https://lux.lumen-labs.org
+Depends: bzip2, gpgme, libgit2, libgpg-error, lua54, openssl, xz-utils
+Provides: lx
+Description: A package manager for Lua, similar to luarocks
+Filename: ./lux-cli_0.55.10-1_aarch64.deb
+Size: 9524504
+MD5sum: e583a56a69a94d715494fd0ba62898f1
+SHA1: 68b3db2612640ac76ce4a1f3b45aebfed6904141
+SHA256: 05d3bc685e1b91431ec76ceca5c3955862a10a7feb0cb246169b449383517c37
+
 Package: minizinc-static
 Architecture: aarch64
 Installed-Size: 21636

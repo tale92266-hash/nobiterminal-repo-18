@@ -135,6 +135,50 @@ MD5sum: b8fa461b8fabd8550c390825fe96cc78
 SHA1: ea46063be6d1956334288b4cc7ab3a6c4da81255
 SHA256: bbaae3c0e165909d524f602c0ae058d3147b6085f694acd4d595b03b83ee1a27
 
+Package: pypy3-tests
+Architecture: aarch64
+Installed-Size: 29360
+Maintainer: @licy183
+Version: 8.0.0-3
+Homepage: https://pypy.org
+Depends: pypy3 (= 8.0.0-3)
+Description: Test files for PyPy 3
+Filename: ./pypy3-tests_8.0.0-3_aarch64.deb
+Size: 3491100
+MD5sum: b04f48d8965af05038ca196763502cda
+SHA1: 51647cf3b9b392abacb9aa244a01a71713def9f7
+SHA256: 62fddb45d16f9a95ca110c420226fe5c19196f3750fe51626b13db897d0aa07a
+
+Package: pypy3-tkinter
+Architecture: aarch64
+Installed-Size: 132
+Maintainer: @licy183
+Version: 8.0.0-3
+Homepage: https://pypy.org
+Depends: tk, pypy3 (= 8.0.0-3)
+Description: Tkinter support for PyPy 3
+Filename: ./pypy3-tkinter_8.0.0-3_aarch64.deb
+Size: 16484
+MD5sum: 3d93e36bea5c2b947d0cfd616ec24140
+SHA1: dcd1273fd2b11df374db4fccd86f7c71e930262e
+SHA256: 9207c9b8f6181907834bdf40d830b33380bad0ae5527f818762efba75d37e0da
+
+Package: pypy3
+Architecture: aarch64
+Installed-Size: 72792
+Maintainer: @licy183
+Version: 8.0.0-3
+Homepage: https://pypy.org
+Depends: gdbm, libandroid-posix-semaphore, libandroid-support, libbz2, libcrypt, libexpat, libffi, liblzma, libsqlite, ncurses, ncurses-ui-libs, openssl, zlib
+Recommends: clang, make, pkg-config
+Suggests: pypy3-tkinter
+Description: A fast, compliant alternative implementation of Python 3
+Filename: ./pypy3_8.0.0-3_aarch64.deb
+Size: 13605604
+MD5sum: e2a54a6e2792329cee159c24ed5926c6
+SHA1: c595e342b897a901c740ca7f425f44ba66bc8eae
+SHA256: c4ef134394458b6b29039126d8bd8e79486cfabb008d127375851295ab6ba043
+
 Package: python-grpcio
 Architecture: aarch64
 Installed-Size: 20952

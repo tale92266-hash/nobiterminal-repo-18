@@ -12,6 +12,34 @@ MD5sum: b6bcb58b806ea6cce91561a772ecbcf4
 SHA1: 56da1568584dec7cd5216fce6f051b38e174eaaa
 SHA256: 60f799f21fdcb5ffebb5ff2036a57b1bd307399985e6b172b451525a9bf2a7cb
 
+Package: minizinc-static
+Architecture: aarch64
+Installed-Size: 21636
+Maintainer: @termux
+Version: 2.11.1-1
+Homepage: https://github.com/MiniZinc/libminizinc
+Depends: minizinc (= 2.11.1-1)
+Description: Static libraries for minizinc
+Filename: ./minizinc-static_2.11.1-1_aarch64.deb
+Size: 2646268
+MD5sum: a9cf9f013d00709145bd4daf8163e11b
+SHA1: de7d2492b3c7aad3bc2ba3435b6cc2096560c97b
+SHA256: 2850aa153a112baf4a103248960f80805594cf85ad24ef95a4ea8f13510b2e2e
+
+Package: minizinc
+Architecture: aarch64
+Installed-Size: 17628
+Maintainer: @termux
+Version: 2.11.1-1
+Homepage: https://github.com/MiniZinc/libminizinc
+Depends: libandroid-spawn, libc++, zlib, gecode
+Description: A medium-level constraint modelling language
+Filename: ./minizinc_2.11.1-1_aarch64.deb
+Size: 2618892
+MD5sum: b8fa461b8fabd8550c390825fe96cc78
+SHA1: ea46063be6d1956334288b4cc7ab3a6c4da81255
+SHA256: bbaae3c0e165909d524f602c0ae058d3147b6085f694acd4d595b03b83ee1a27
+
 Package: rabbitmq-server
 Architecture: all
 Installed-Size: 67400

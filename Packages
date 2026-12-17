@@ -135,6 +135,32 @@ MD5sum: b8fa461b8fabd8550c390825fe96cc78
 SHA1: ea46063be6d1956334288b4cc7ab3a6c4da81255
 SHA256: bbaae3c0e165909d524f602c0ae058d3147b6085f694acd4d595b03b83ee1a27
 
+Package: oxfmt
+Architecture: aarch64
+Installed-Size: 7248
+Maintainer: @termux
+Version: 1.98.0-1
+Homepage: https://oxc.rs/
+Description: Oxc JavaScript formatter
+Filename: ./oxfmt_1.98.0-1_aarch64.deb
+Size: 2133424
+MD5sum: 5c30ded6dbe4bca7d20f276b9bfcc724
+SHA1: ee7c895372e7c3a489008b7271549456a3bbe30d
+SHA256: 6a70c80e27a35147296448f59dfac92189a19c89f61e29a14362ca31f7d253f1
+
+Package: oxlint
+Architecture: aarch64
+Installed-Size: 15288
+Maintainer: @termux
+Version: 1.98.0-1
+Homepage: https://oxc.rs/
+Description: Oxc JavaScript linter
+Filename: ./oxlint_1.98.0-1_aarch64.deb
+Size: 4373512
+MD5sum: 3910e14f15b10dd8f59608f2d573c578
+SHA1: a9e928bfc6bc4bf905477198c1b5bc41306feed5
+SHA256: 397462f255600b45bca528a43dacecfaff514fbbc41b09a6084b590d53ae77ad
+
 Package: pypy3-tests
 Architecture: aarch64
 Installed-Size: 29360

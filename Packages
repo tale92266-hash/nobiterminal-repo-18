@@ -25,3 +25,17 @@ Size: 31794868
 MD5sum: f4ba6c7e5d2c67814e772cf643d1022c
 SHA1: 1fba4315214c002f09c8c5938b7ccaf37780c888
 SHA256: bfbb855bf76ea789e36c7071dbe8afe93171dd963609397b08d260df6c6845bc
+
+Package: tuicr
+Architecture: aarch64
+Installed-Size: 12836
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 0.31.0-2
+Homepage: https://github.com/agavra/tuicr
+Depends: libgit2, libssh2, openssl, zlib
+Description: A code review TUI with vim keybindings, exports to GitHub, GitLab, Gitea, Bitbucket, or clipboard
+Filename: ./tuicr_0.31.0-2_aarch64.deb
+Size: 4792116
+MD5sum: 7a3cc6d3fff01a5c3ebb95475a4a427d
+SHA1: eb11d658b2cdaf077bc2e892cdb1e665b9b9c551
+SHA256: df86e9bd9d5d41dc3a294a9f08605aa5df891c5850c0573014cdc6c461ed4f4d

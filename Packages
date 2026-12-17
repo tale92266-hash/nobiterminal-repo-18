@@ -39,3 +39,17 @@ Size: 4792116
 MD5sum: 7a3cc6d3fff01a5c3ebb95475a4a427d
 SHA1: eb11d658b2cdaf077bc2e892cdb1e665b9b9c551
 SHA256: df86e9bd9d5d41dc3a294a9f08605aa5df891c5850c0573014cdc6c461ed4f4d
+
+Package: turbopack
+Architecture: aarch64
+Installed-Size: 90964
+Maintainer: @termux
+Version: 16.5.2-1
+Homepage: https://nextjs.org/
+Depends: ca-certificates
+Description: Rust-based incremental compilation engine and bundler for Next.js
+Filename: ./turbopack_16.5.2-1_aarch64.deb
+Size: 21284456
+MD5sum: ccebe915f9d34aca07653a023c05afad
+SHA1: 036aec2a2f296611c3c978c31293770f14e496fc
+SHA256: 3ebfee8abaf11be1bb35dcc0c65d8ba1c68843abd532c5ef1f819ad583533432

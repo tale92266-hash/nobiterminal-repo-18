@@ -11,3 +11,17 @@ Size: 37487400
 MD5sum: b6bcb58b806ea6cce91561a772ecbcf4
 SHA1: 56da1568584dec7cd5216fce6f051b38e174eaaa
 SHA256: 60f799f21fdcb5ffebb5ff2036a57b1bd307399985e6b172b451525a9bf2a7cb
+
+Package: rabbitmq-server
+Architecture: all
+Installed-Size: 67400
+Maintainer: @termux
+Version: 4.4.2-1
+Homepage: https://github.com/rabbitmq/rabbitmq-server
+Depends: erlang
+Description: Feature rich, multi-protocol messaging and streaming broker
+Filename: ./rabbitmq-server_4.4.2-1_all.deb
+Size: 31794868
+MD5sum: f4ba6c7e5d2c67814e772cf643d1022c
+SHA1: 1fba4315214c002f09c8c5938b7ccaf37780c888
+SHA256: bfbb855bf76ea789e36c7071dbe8afe93171dd963609397b08d260df6c6845bc

@@ -24,6 +24,20 @@ MD5sum: b8eeea62d5317c320b3735f76fa6ba34
 SHA1: 463c3053c51f2b3512d43788192f9e4b7c284b5a
 SHA256: 61fb5012b6010efd5e1f92f75a0051e3da4f0f36e3d0899f9314ab1504f7682e
 
+Package: cargo-binstall
+Architecture: aarch64
+Installed-Size: 11064
+Maintainer: @termux
+Version: 1.30.0-1
+Homepage: https://github.com/cargo-bins/cargo-binstall
+Depends: resolv-conf
+Description: Tool to fetch and install precompiled musl-based static binaries from the Rust ecosystem
+Filename: ./cargo-binstall_1.30.0-1_aarch64.deb
+Size: 4166516
+MD5sum: 1a9b10104cbbf38c21681a8855938651
+SHA1: 7ab25af8b530d977c56a8e1d77e76ebaa24cfeae
+SHA256: 68513b885b681ee88c8d35adfb2fb6949cb929cffb0040f17c75720fee9a5c7d
+
 Package: codon
 Architecture: aarch64
 Installed-Size: 220872

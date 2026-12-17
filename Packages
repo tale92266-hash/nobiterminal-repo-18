@@ -165,6 +165,19 @@ MD5sum: ccebe915f9d34aca07653a023c05afad
 SHA1: 036aec2a2f296611c3c978c31293770f14e496fc
 SHA256: 3ebfee8abaf11be1bb35dcc0c65d8ba1c68843abd532c5ef1f819ad583533432
 
+Package: vale
+Architecture: aarch64
+Installed-Size: 35208
+Maintainer: @termux
+Version: 3.32.0-1
+Homepage: https://vale.sh
+Description: A syntax-aware linter for prose built with speed and extensibility in mind
+Filename: ./vale_3.32.0-1_aarch64.deb
+Size: 9407540
+MD5sum: 1cd63863afd732e1d1dca93bba81debb
+SHA1: cd51296c3b23b7888b85e14bf03ee2bac3064180
+SHA256: 34615d2bc6fb6b226ac66201864fde363ffa4193bb4fd55ab97840320dbec9f7
+
 Package: yosys
 Architecture: aarch64
 Installed-Size: 79768

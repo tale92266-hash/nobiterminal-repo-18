@@ -122,6 +122,37 @@ MD5sum: e583a56a69a94d715494fd0ba62898f1
 SHA1: 68b3db2612640ac76ce4a1f3b45aebfed6904141
 SHA256: 05d3bc685e1b91431ec76ceca5c3955862a10a7feb0cb246169b449383517c37
 
+Package: mariadb-static
+Architecture: aarch64
+Installed-Size: 592
+Maintainer: @termux
+Version: 2:13.1.2-3
+Homepage: https://mariadb.org
+Depends: mariadb (= 2:13.1.2-3)
+Description: Static libraries for mariadb
+Filename: ./mariadb-static_2:13.1.2-3_aarch64.deb
+Size: 111296
+MD5sum: 220e9f0655aeb3f09156fb28676dac83
+SHA1: 8b9e8feff41be30fe86bca16d4cb6b9cc9f0d6df
+SHA256: 00679fa1b390822723bb64665bdf5ab2614fe095e1ad958684d9a3d165d6a9c2
+
+Package: mariadb
+Architecture: aarch64
+Installed-Size: 198324
+Maintainer: @termux
+Version: 2:13.1.2-3
+Homepage: https://mariadb.org
+Breaks: mariadb-dev
+Depends: libandroid-support, libbz2, libc++, libcrypt, libedit, liblz4, libxml2, liblzma, ncurses, openssl, pcre2, zlib, zstd
+Conflicts: mysql
+Replaces: mariadb-dev
+Description: A fast, stable and multi-user, multi-threaded SQL database server
+Filename: ./mariadb_2:13.1.2-3_aarch64.deb
+Size: 15165016
+MD5sum: 86c9e742e1dd00a24a9e3c3519a0db83
+SHA1: 1ab1df00cfc26fa81b724afcf5891c960c6d1a89
+SHA256: 6a943e0bb22cd2f4d4fbf3fb86a086340dacec1392abe6dba38ac1c1827846b8
+
 Package: minizinc-static
 Architecture: aarch64
 Installed-Size: 21636

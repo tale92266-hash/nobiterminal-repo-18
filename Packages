@@ -66,6 +66,20 @@ MD5sum: b8fa461b8fabd8550c390825fe96cc78
 SHA1: ea46063be6d1956334288b4cc7ab3a6c4da81255
 SHA256: bbaae3c0e165909d524f602c0ae058d3147b6085f694acd4d595b03b83ee1a27
 
+Package: python-grpcio
+Architecture: aarch64
+Installed-Size: 20952
+Maintainer: @termux
+Version: 1.86.1-1
+Homepage: https://grpc.io/
+Depends: abseil-cpp, c-ares, ca-certificates, libc++, libre2, openssl, python, python-pip, zlib
+Description: High performance, open source, general RPC framework that puts mobile and HTTP/2 first
+Filename: ./python-grpcio_1.86.1-1_aarch64.deb
+Size: 3912140
+MD5sum: 14a2341651fca535fd32479e9442a1a6
+SHA1: 37777dc63b6a7b66e8dd3cc34ed9605cdf73832a
+SHA256: 96aed15482d9393d907cf95d554c4ba5938ff38827ec253350b2f5eda7a6a066
+
 Package: rabbitmq-server
 Architecture: all
 Installed-Size: 67400

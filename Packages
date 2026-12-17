@@ -38,6 +38,35 @@ MD5sum: 33e99774dba68ff4b7c069e2825bb4a5
 SHA1: d4b9a8125664f2ffab27b28f64befed99d2a5c32
 SHA256: 7865e3a4880dcafba7288db9709bed4bfa55f79001e71d6a5faae0016defd1dd
 
+Package: lfortran-static
+Architecture: aarch64
+Installed-Size: 3000
+Maintainer: @termux
+Version: 0.71.0-1
+Homepage: https://lfortran.org/
+Depends: lfortran (= 0.71.0-1)
+Description: Static libraries for lfortran
+Filename: ./lfortran-static_0.71.0-1_aarch64.deb
+Size: 281884
+MD5sum: 4df353c253b6023079a03f4a4a0972b8
+SHA1: 7dd23e20de7ab40ebcbdbe0c6ea1bbdd9e0b9b2d
+SHA256: 0992eab544d6cc7db95e57f1fe16589cb825995448784adac3fec90e20de3870
+
+Package: lfortran
+Architecture: aarch64
+Installed-Size: 92228
+Maintainer: @termux
+Version: 0.71.0-1
+Homepage: https://lfortran.org/
+Depends: clang, libandroid-complex-math, libandroid-spawn, libc++, ncurses, zlib, zstd
+Suggests: libkokkos
+Description: A modern open-source interactive Fortran compiler
+Filename: ./lfortran_0.71.0-1_aarch64.deb
+Size: 19174420
+MD5sum: 01320cdcb04f21e04978d4ce99c5a465
+SHA1: e756382e614d966cfdc1f492ddb998feab3e43c7
+SHA256: cd247b9ab2b4c9b3baa93dc19d3ebc6d38bd432f7a1b9de20416901c75851944
+
 Package: minizinc-static
 Architecture: aarch64
 Installed-Size: 21636

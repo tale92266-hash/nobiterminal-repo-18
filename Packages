@@ -749,6 +749,20 @@ MD5sum: 3eca2dfb9d8d56458f345331789f8391
 SHA1: 55fea4782b00d6e0b7df5d48eb5dcaac73e7d6ad
 SHA256: aec206ed05b9f4479bcebda8ce5d4496c2607ee712775e604fe36b96fde295b8
 
+Package: pnpm
+Architecture: aarch64
+Installed-Size: 51404
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 12.30.1-1
+Homepage: https://pnpm.io
+Depends: git, nodejs | nodejs-lts
+Description: Fast, disk space efficient package manager for JavaScript
+Filename: ./pnpm_12.30.1-1_aarch64.deb
+Size: 16171068
+MD5sum: da4c8e952da3933f7f0d4880ae160b22
+SHA1: f3e80381845684dc3811a6dcabff90251804cf06
+SHA256: 020066809be38abbef5eb75a1c686db4231dfe369fce3177b423e302d25fb8ac
+
 Package: pypy3-tests
 Architecture: aarch64
 Installed-Size: 29360

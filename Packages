@@ -210,6 +210,20 @@ MD5sum: 317eec4bead49ad361bfa99f29c0edba
 SHA1: be150707ee57edbb61a9f5e55b085344b4f11b35
 SHA256: 751b750d9de0c49a330a65d672f1bcb85fdc863d27f5d4dda8ba70a290df39b7
 
+Package: gh
+Architecture: aarch64
+Installed-Size: 42928
+Maintainer: Krishna kanhaiya @kcubeterm
+Version: 2.108.0-1
+Homepage: https://cli.github.com/
+Recommends: openssh
+Description: GitHub’s official command line tool
+Filename: ./gh_2.108.0-1_aarch64.deb
+Size: 10069624
+MD5sum: 617f036fb3ee7baf684747ea1211e224
+SHA1: f5052e043e623fb825d0fa59b37a85140a34fa31
+SHA256: a9d818aee4bba2fa896ae3bc6f851149cee04a26af7d9bcbe2bee069e76c579b
+
 Package: git-credential-manager
 Architecture: aarch64
 Installed-Size: 23564

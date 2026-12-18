@@ -974,6 +974,20 @@ MD5sum: 14a2341651fca535fd32479e9442a1a6
 SHA1: 37777dc63b6a7b66e8dd3cc34ed9605cdf73832a
 SHA256: 96aed15482d9393d907cf95d554c4ba5938ff38827ec253350b2f5eda7a6a066
 
+Package: python-ruff
+Architecture: aarch64
+Installed-Size: 516
+Maintainer: @termux
+Version: 0.17.8-1
+Homepage: https://github.com/charliermarsh/ruff
+Depends: python, python-pip, ruff (= 0.17.8-1)
+Description: An extremely fast Python linter, written in Rust (Python bindings)
+Filename: ./python-ruff_0.17.8-1_aarch64.deb
+Size: 48636
+MD5sum: a87f11be00219d0d4ca3322c27db8c92
+SHA1: 33cfb9b78241a89a425df0239dd8d21bbaec785c
+SHA256: 67ce0de0384e5133199208b40f9e212d124a4f243f75fe96ac5ee1f61ff34b09
+
 Package: rabbitmq-server
 Architecture: all
 Installed-Size: 67400
@@ -1014,6 +1028,19 @@ Size: 27130800
 MD5sum: 9ff3bf2d2328f37696e36014f6fef009
 SHA1: 67e75e55ba9a142dfa13be2b5ef6464f33ba5ca2
 SHA256: 976160df81e73bf7b676aace4156a0e4162f3b00f9f3cff31fb8ef53694fa93b
+
+Package: ruff
+Architecture: aarch64
+Installed-Size: 21296
+Maintainer: @termux
+Version: 0.17.8-1
+Homepage: https://github.com/charliermarsh/ruff
+Description: An extremely fast Python linter, written in Rust
+Filename: ./ruff_0.17.8-1_aarch64.deb
+Size: 6192072
+MD5sum: f76615f5948b8990cf248ad8b9a440ee
+SHA1: 64da087c0f9517019eff8ffa39ee22f425d6784a
+SHA256: d9b13556dd4c3fc281a4089a33bc1ebeb6fbe1abf395d7dcc5df6b5d7f52a537
 
 Package: sqlcipher
 Architecture: aarch64

@@ -12,6 +12,19 @@ MD5sum: 444d5624320592cce817c925353dcf69
 SHA1: 02ee0449649dfb18ce20320b6cfb670452a95192
 SHA256: 1abc4974232fa8cb303466f3d7abf2d4400c774f7e9c41b2bb78699c21fb3858
 
+Package: aerc
+Architecture: aarch64
+Installed-Size: 19688
+Maintainer: @termux
+Version: 0.22.1-1
+Homepage: https://aerc-mail.org/
+Description: A pretty good email client
+Filename: ./aerc_0.22.1-1_aarch64.deb
+Size: 5271492
+MD5sum: e3c621c1a15a30f25ca4e38e14662f86
+SHA1: 2bb048d37481e22a3363a25ab9b5550a89555ba0
+SHA256: eb4b9513ccf110b6a9476beb4b6ada9d583d12b745c62f44fb6cb6bb5f32e069
+
 Package: air
 Architecture: aarch64
 Installed-Size: 8372

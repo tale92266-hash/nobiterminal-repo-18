@@ -636,6 +636,23 @@ MD5sum: e583a56a69a94d715494fd0ba62898f1
 SHA1: 68b3db2612640ac76ce4a1f3b45aebfed6904141
 SHA256: 05d3bc685e1b91431ec76ceca5c3955862a10a7feb0cb246169b449383517c37
 
+Package: lyrebird
+Architecture: aarch64
+Installed-Size: 18476
+Maintainer: @termux
+Version: 0.10.2-1
+Homepage: https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports
+Breaks: obfs4proxy
+Depends: tor
+Replaces: obfs4proxy
+Provides: obfs4proxy
+Description: A pluggable transport plugin for Tor
+Filename: ./lyrebird_0.10.2-1_aarch64.deb
+Size: 4655516
+MD5sum: 3bf8affc719956febf83c8fb4163fd2e
+SHA1: a4121ab18f4bc197012f50eee398188baea75f67
+SHA256: c86cf982d8a9b92494469ce7bb450232b563ae8e8767611caa22635c1ede22d8
+
 Package: mailpit
 Architecture: aarch64
 Installed-Size: 27176

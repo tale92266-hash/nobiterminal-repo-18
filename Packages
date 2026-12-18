@@ -1126,6 +1126,20 @@ MD5sum: 506bcb52a8b1a7bf7223ae42f80581c7
 SHA1: 30a3415abfa24d9aa50607b307818bb3b722448e
 SHA256: 6398e5e5d33e9d4121596e3aa117f4baee89b9c37f62b29e8a68eb845a5642e9
 
+Package: swi-prolog
+Architecture: aarch64
+Installed-Size: 23400
+Maintainer: @termux
+Version: 11.1.2-1
+Homepage: https://swi-prolog.org/
+Depends: libandroid-execinfo, libarchive, libcrypt, libdb, libedit, libgmp, libyaml, ncurses, openssl, ossp-uuid, pcre2, python, unixodbc, zlib
+Description: Most popular and complete prolog implementation
+Filename: ./swi-prolog_11.1.2-1_aarch64.deb
+Size: 4509668
+MD5sum: 1715b2baa39b1a5e6c2fbb6e8f4943c0
+SHA1: 28c53d504c954d669ea46bcad25f59e1f653d390
+SHA256: 71abd8b76fe015989055da2544e836310509f440d3e833efb740e131a5303585
+
 Package: tectonic
 Architecture: aarch64
 Installed-Size: 16724

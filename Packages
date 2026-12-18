@@ -179,6 +179,53 @@ MD5sum: 01320cdcb04f21e04978d4ce99c5a465
 SHA1: e756382e614d966cfdc1f492ddb998feab3e43c7
 SHA256: cd247b9ab2b4c9b3baa93dc19d3ebc6d38bd432f7a1b9de20416901c75851944
 
+Package: llama-cpp-backend-opencl
+Architecture: aarch64
+Installed-Size: 4356
+Maintainer: @termux
+Version: 1.2.0-1
+Homepage: https://github.com/ggml-org/llama.cpp
+Depends: llama-cpp (= 1.2.0-1)
+Recommends: ocl-icd
+Suggests: opencl-vendor-driver | clvk
+Description: OpenCL Backend for LLaMA.cpp
+Filename: ./llama-cpp-backend-opencl_1.2.0-1_aarch64.deb
+Size: 616208
+MD5sum: c544730008f9d46cbd85a2a4f36cbc58
+SHA1: dc529adde83e59cc1900c45fcfa591f3f3e3ba47
+SHA256: 1c5f8834b71a0f7f711450c4dfe84b0dc7fedefc599f1b5ec3a7fe17db4f0308
+
+Package: llama-cpp-backend-vulkan
+Architecture: aarch64
+Installed-Size: 9804
+Maintainer: @termux
+Version: 1.2.0-1
+Homepage: https://github.com/ggml-org/llama.cpp
+Depends: llama-cpp (= 1.2.0-1)
+Recommends: vulkan-loader
+Suggests: vulkan-loader-generic, mesa-vulkan-icd-freedreno
+Description: Vulkan Backend for LLaMA.cpp
+Filename: ./llama-cpp-backend-vulkan_1.2.0-1_aarch64.deb
+Size: 2080420
+MD5sum: 0e14f3d26330b4799acdd8fd12696679
+SHA1: a8f6fbef433a99c2e18cbd276e3c88f47d217160
+SHA256: 227f4a67b18e66e4c68318f332f8e323eac56b9316e38e6042d118240280016c
+
+Package: llama-cpp
+Architecture: aarch64
+Installed-Size: 31580
+Maintainer: @termux
+Version: 1.2.0-1
+Homepage: https://github.com/ggml-org/llama.cpp
+Depends: libandroid-spawn, libc++, libcurl
+Suggests: llama-cpp-backend-vulkan, llama-cpp-backend-opencl
+Description: LLM inference in C/C++
+Filename: ./llama-cpp_1.2.0-1_aarch64.deb
+Size: 8486316
+MD5sum: 0b7f7483484d7143ba0bc78d0b42da53
+SHA1: 6d37798ca5bec9dc42c8193421e6a5cf2fbfd0ee
+SHA256: 8acb47d65c25edbc487d714e3edcda57b2cdb4ea1439199b7114b05a7a6f9b55
+
 Package: lua-language-server
 Architecture: aarch64
 Installed-Size: 11428

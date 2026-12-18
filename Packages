@@ -320,6 +320,21 @@ MD5sum: 8da4905d60827b53d24d7d57e75d1f5d
 SHA1: a03bf16be032e125f95bd9576296fe428ba97a7b
 SHA256: c4bf1136daa926324dbf6f3c3efbdd4247f935b19d44d38276464cde602eb668
 
+Package: kew
+Architecture: aarch64
+Installed-Size: 1464
+Maintainer: @termux
+Version: 4.4.5-1
+Homepage: https://kewplayer.com
+Depends: chafa, faad2, fftw, glib, libandroid-spawn, libogg, libvorbis, libopus, opusfile, taglib
+Suggests: chroma-visualizer
+Description: Music for the Shell
+Filename: ./kew_4.4.5-1_aarch64.deb
+Size: 475324
+MD5sum: ae336e4dbb9d9e6a38614b0ece673437
+SHA1: 9791d558eb341f40c49193f7a798bf23f754065c
+SHA256: efbcd08662796599d935fe3a85e9a0b013d05a35a5ddb2af2a19feab90ee5d76
+
 Package: lfortran-static
 Architecture: aarch64
 Installed-Size: 3000

@@ -107,6 +107,19 @@ MD5sum: 5c9fa9b359698fe4fde4a9841ce9b061
 SHA1: 85e1a47100772cb5e312594eb26e2a6ff85beecd
 SHA256: 802616013e0d0ed96b498268eabfa93b1045cc6d840950850499321e184ef4d9
 
+Package: cloudflared
+Architecture: aarch64
+Installed-Size: 28908
+Maintainer: @termux
+Version: 2026.12.2-1
+Homepage: https://github.com/cloudflare/cloudflared
+Description: A tunneling daemon that proxies traffic from the Cloudflare network to your origins
+Filename: ./cloudflared_2026.12.2-1_aarch64.deb
+Size: 6825548
+MD5sum: 9ebb4018d69232f59625a44582aafab0
+SHA1: 29cfad071c71bd73c17186c236e2a05fea1fed99
+SHA256: 3e9a76dc36dc3763419cd76696c8ee2a3f3914494355e66b3d16ccd12448c5bf
+
 Package: codon
 Architecture: aarch64
 Installed-Size: 220872

@@ -25,6 +25,19 @@ MD5sum: 32ca6e8d6e38b531d84ac6c1822bdcf2
 SHA1: f3b22db8b53b75cc17c422cb7de69bb503ee7d09
 SHA256: 1aa16c2b2c162651aeb6ec9ed8ab314b784c722d451a7b9274fe538b847b3db6
 
+Package: azure-dev-cli
+Architecture: aarch64
+Installed-Size: 62944
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 1.41.0-1
+Homepage: https://learn.microsoft.com/en-us/azure/developer/azure-developer-cli/
+Description: Developer-centric CLI for creating, provisioning and deploying Azure applications (azd)
+Filename: ./azure-dev-cli_1.41.0-1_aarch64.deb
+Size: 12915772
+MD5sum: 61926546c770d0d402f72eb93b7d52df
+SHA1: 3bdf757a144e529ab4683ab6912539b05e318ea2
+SHA256: c646b498c44568ba481932bffa3ace358c44c209a459890b4c0b20586b340a6e
+
 Package: biome2
 Architecture: aarch64
 Installed-Size: 103756

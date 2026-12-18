@@ -52,6 +52,20 @@ MD5sum: 1a9b10104cbbf38c21681a8855938651
 SHA1: 7ab25af8b530d977c56a8e1d77e76ebaa24cfeae
 SHA256: 68513b885b681ee88c8d35adfb2fb6949cb929cffb0040f17c75720fee9a5c7d
 
+Package: cfitsio
+Architecture: aarch64
+Installed-Size: 1864
+Maintainer: @termux
+Version: 4.8.0-1
+Homepage: https://heasarc.gsfc.nasa.gov/fitsio/
+Depends: curl, zlib
+Description: a library of C and Fortran subroutines for reading and writing data files in FITS (Flexible Image Transport System) data format
+Filename: ./cfitsio_4.8.0-1_aarch64.deb
+Size: 468048
+MD5sum: 4cf23fd213336cc2c4de38ccd792ca70
+SHA1: 0dba837555772fa5cb61b859ee355cae71a2c5bf
+SHA256: bf322f952450b143fc40f1c3b1be880fff3e95d89adfb50666bcc80641b3c518
+
 Package: codon
 Architecture: aarch64
 Installed-Size: 220872

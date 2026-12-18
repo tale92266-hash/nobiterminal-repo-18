@@ -1109,6 +1109,19 @@ MD5sum: b223856324bf19f33e9ec5ccfc8b5592
 SHA1: 3b797cffa754128bb7406453228eac94bea941ab
 SHA256: 2cf48168a2f8c5159dbcf49914d2305e922bdbf555c3ae82f9c33c0753403a8a
 
+Package: wasmtime
+Architecture: aarch64
+Installed-Size: 41700
+Maintainer: @termux
+Version: 51.0.2-1
+Homepage: https://wasmtime.dev/
+Description: A standalone runtime for WebAssembly
+Filename: ./wasmtime_51.0.2-1_aarch64.deb
+Size: 8540064
+MD5sum: fd5889a2abeab128d755a6b7f10afcc7
+SHA1: 9115e8849b6d9e15a847e6f4d985847cb5ea9f3e
+SHA256: 22215c109d8c43d8a0ccaf0ce9eeb9e2fdbca225c6308cb46e18e72f4a9da03c
+
 Package: yosys
 Architecture: aarch64
 Installed-Size: 79768

@@ -121,6 +121,19 @@ MD5sum: b6bcb58b806ea6cce91561a772ecbcf4
 SHA1: 56da1568584dec7cd5216fce6f051b38e174eaaa
 SHA256: 60f799f21fdcb5ffebb5ff2036a57b1bd307399985e6b172b451525a9bf2a7cb
 
+Package: doctl
+Architecture: aarch64
+Installed-Size: 40584
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 2.19.0-1
+Homepage: https://github.com/digitalocean/doctl
+Description: The official command line interface for the DigitalOcean API
+Filename: ./doctl_2.19.0-1_aarch64.deb
+Size: 9355544
+MD5sum: 9bd44e972608bbc93e1fc7c2176ee65d
+SHA1: 3922c7f462094462b70bbf29f14678342d6045e5
+SHA256: 0ba3aa208fee94b7405e54f816b2b936fe61938af3f9f153483979b1f11a40d7
+
 Package: elinks
 Architecture: aarch64
 Installed-Size: 1392

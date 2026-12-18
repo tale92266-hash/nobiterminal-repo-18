@@ -66,6 +66,34 @@ MD5sum: 4cf23fd213336cc2c4de38ccd792ca70
 SHA1: 0dba837555772fa5cb61b859ee355cae71a2c5bf
 SHA256: bf322f952450b143fc40f1c3b1be880fff3e95d89adfb50666bcc80641b3c518
 
+Package: chafa-static
+Architecture: aarch64
+Installed-Size: 536
+Maintainer: @termux
+Version: 1.18.3-3
+Homepage: https://hpjansson.org/chafa/
+Depends: chafa (= 1.18.3-3)
+Description: Static libraries for chafa
+Filename: ./chafa-static_1.18.3-3_aarch64.deb
+Size: 104288
+MD5sum: 18f58af8a7dfad4af822e04d46050efe
+SHA1: 76e7d121ee12be0ef2ebadea41174bc894d12702
+SHA256: 8a81d7028621637cd2629ba0e641fec6954981690755de3198b9e5b2f514586e
+
+Package: chafa
+Architecture: aarch64
+Installed-Size: 796
+Maintainer: @termux
+Version: 1.18.3-3
+Homepage: https://hpjansson.org/chafa/
+Depends: freetype, glib, libavif, libcairo, libheif, libjpeg-turbo, libjxl, librsvg, libtiff, libwebp
+Description: Image-to-text converter supporting a wide range of symbols, etc.
+Filename: ./chafa_1.18.3-3_aarch64.deb
+Size: 177524
+MD5sum: 5c9fa9b359698fe4fde4a9841ce9b061
+SHA1: 85e1a47100772cb5e312594eb26e2a6ff85beecd
+SHA256: 802616013e0d0ed96b498268eabfa93b1045cc6d840950850499321e184ef4d9
+
 Package: codon
 Architecture: aarch64
 Installed-Size: 220872

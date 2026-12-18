@@ -135,6 +135,23 @@ MD5sum: f6ccc847694f19ba017142fe3468bb39
 SHA1: 5bbe8bca9dee4673c6ef83778721c042ea417ef8
 SHA256: 9514d72930af0af49698f44ab1d2a89867ed7dfe3b85f147a90c679303ffd758
 
+Package: ffmpeg
+Architecture: aarch64
+Installed-Size: 38580
+Maintainer: @termux
+Version: 9.1-6
+Homepage: https://ffmpeg.org
+Breaks: ffmpeg-dev
+Depends: fontconfig, freetype, fribidi, game-music-emu, harfbuzz, libaom, libandroid-glob, libandroid-shmem, libandroid-stub, libass, libbluray, libbs2b, libbz2, libdav1d, libdvdnav, libdvdread, libiconv, libjxl, liblzma, libmysofa, libmp3lame, libopencore-amr, libopenmpt, libopus, libplacebo, librav1e, libsoxr, libsrt, libssh, libtheora, libv4l, libvidstab, libvmaf, libvo-amrwbenc, libvorbis, libvpx, libwebp, libx264, libx265, libxcb, libxml2, libzimg, libzmq, littlecms, ocl-icd, openssl, rubberband, svt-av1, vulkan-icd, xvidcore, zlib
+Conflicts: libav
+Replaces: ffmpeg-dev
+Description: Tools and libraries to manipulate a wide range of multimedia formats and protocols
+Filename: ./ffmpeg_9.1-6_aarch64.deb
+Size: 12130408
+MD5sum: f3ee75ed92415fda0dadf337c9218629
+SHA1: 14cc3617b5affa369b8701c74b5247995ea970ba
+SHA256: 5539aac05dee0ad37751e3091f3aa4bd9df350a660fe656d9b985710d9d45ced
+
 Package: flex-static
 Architecture: aarch64
 Installed-Size: 36

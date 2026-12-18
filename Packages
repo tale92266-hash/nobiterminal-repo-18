@@ -682,6 +682,20 @@ MD5sum: 55292f332870e0a0f1345d420a58f655
 SHA1: 8b073f2c5edccf51e612c586b03ba620da1ea514
 SHA256: 5403e6364e428ab575734d14d501e6502629095d8c4e6c6dc395f6a9a44d57c5
 
+Package: opentofu
+Architecture: aarch64
+Installed-Size: 113524
+Maintainer: @termux
+Version: 1.13.12-1
+Homepage: https://opentofu.org/
+Suggests: git
+Description: Open source infrastructure as code tool
+Filename: ./opentofu_1.13.12-1_aarch64.deb
+Size: 20960180
+MD5sum: d4321c655e0c5e706890d2e66ec97532
+SHA1: 2c9e1ae92d5942978f86d1e63e8fb5d9242bf0f6
+SHA256: 91e5857e117689025501ef6ae06177d34ca68703ec8c7100409331c2cf2ae39f
+
 Package: oxfmt
 Architecture: aarch64
 Installed-Size: 7248

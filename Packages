@@ -794,6 +794,20 @@ MD5sum: f4ba6c7e5d2c67814e772cf643d1022c
 SHA1: 1fba4315214c002f09c8c5938b7ccaf37780c888
 SHA256: bfbb855bf76ea789e36c7071dbe8afe93171dd963609397b08d260df6c6845bc
 
+Package: rolldown
+Architecture: aarch64
+Installed-Size: 177920
+Maintainer: @termux
+Version: 1.5.1-1
+Homepage: https://rolldown.rs/
+Depends: nodejs | nodejs-lts, yuku
+Description: Fast JavaScript/TypeScript bundler in Rust with Rollup-compatible API
+Filename: ./rolldown_1.5.1-1_aarch64.deb
+Size: 27130800
+MD5sum: 9ff3bf2d2328f37696e36014f6fef009
+SHA1: 67e75e55ba9a142dfa13be2b5ef6464f33ba5ca2
+SHA256: 976160df81e73bf7b676aace4156a0e4162f3b00f9f3cff31fb8ef53694fa93b
+
 Package: sqlcipher
 Architecture: aarch64
 Installed-Size: 5100

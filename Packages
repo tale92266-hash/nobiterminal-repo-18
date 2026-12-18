@@ -222,6 +222,21 @@ MD5sum: 01320cdcb04f21e04978d4ce99c5a465
 SHA1: e756382e614d966cfdc1f492ddb998feab3e43c7
 SHA256: cd247b9ab2b4c9b3baa93dc19d3ebc6d38bd432f7a1b9de20416901c75851944
 
+Package: libsoup3
+Architecture: aarch64
+Installed-Size: 1920
+Maintainer: @termux
+Version: 3.8.2-1
+Homepage: https://libsoup.gnome.org/libsoup-3.0/
+Depends: brotli, glib, libnghttp2, libpsl, libsqlite, zlib
+Recommends: glib-networking
+Description: HTTP client and server library
+Filename: ./libsoup3_3.8.2-1_aarch64.deb
+Size: 293388
+MD5sum: b2db006949d1ccda1b2bb31ff908f950
+SHA1: 952d1a89cb0d04dd0864793a3586975b7dfa92f5
+SHA256: cbe2010e2a7c23045c27da74106e382737557ec97e550392816c038ae20f54f7
+
 Package: llama-cpp-backend-opencl
 Architecture: aarch64
 Installed-Size: 4356

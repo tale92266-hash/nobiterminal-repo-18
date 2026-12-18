@@ -1192,6 +1192,21 @@ MD5sum: 1cd63863afd732e1d1dca93bba81debb
 SHA1: cd51296c3b23b7888b85e14bf03ee2bac3064180
 SHA256: 34615d2bc6fb6b226ac66201864fde363ffa4193bb4fd55ab97840320dbec9f7
 
+Package: vhs
+Architecture: aarch64
+Installed-Size: 19680
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 2.0.1-1
+Homepage: https://github.com/charmbracelet/vhs
+Depends: ttyd, ffmpeg
+Recommends: chromium
+Description: Your CLI home video recorder
+Filename: ./vhs_2.0.1-1_aarch64.deb
+Size: 4766564
+MD5sum: c6aeaac7820468dd562d11e2870305bb
+SHA1: 311e31610cae9468ad838ac60e8b610d66eb8322
+SHA256: 830c99f111d67158c3b5d3f7799bd225e2632316d43261d76d94d023a97eefdf
+
 Package: viu
 Architecture: aarch64
 Installed-Size: 4072

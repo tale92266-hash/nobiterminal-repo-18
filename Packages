@@ -593,6 +593,20 @@ MD5sum: 506bcb52a8b1a7bf7223ae42f80581c7
 SHA1: 30a3415abfa24d9aa50607b307818bb3b722448e
 SHA256: 6398e5e5d33e9d4121596e3aa117f4baee89b9c37f62b29e8a68eb845a5642e9
 
+Package: tectonic
+Architecture: aarch64
+Installed-Size: 16724
+Maintainer: @termux
+Version: 0.17.0-4
+Homepage: https://tectonic-typesetting.github.io/
+Depends: fontconfig, freetype, harfbuzz, libc++, libgraphite, libicu, libpng, openssl, zlib
+Description: A modernized, complete, self-contained TeX/LaTeX engine
+Filename: ./tectonic_0.17.0-4_aarch64.deb
+Size: 4142572
+MD5sum: 9cb87a49a2f99c637524093b2468428e
+SHA1: 5d89f58806b5a71013ae10a0ae6f905cdc141ea7
+SHA256: ca147be0c58fe37d0aec06505ba6233cad7b273cda85ed9ca47f3a4247e68584
+
 Package: tuicr
 Architecture: aarch64
 Installed-Size: 12836

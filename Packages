@@ -378,6 +378,19 @@ MD5sum: ae336e4dbb9d9e6a38614b0ece673437
 SHA1: 9791d558eb341f40c49193f7a798bf23f754065c
 SHA256: efbcd08662796599d935fe3a85e9a0b013d05a35a5ddb2af2a19feab90ee5d76
 
+Package: kubectl
+Architecture: aarch64
+Installed-Size: 60316
+Maintainer: @termux
+Version: 1.38.0-1
+Homepage: https://kubernetes.io/
+Description: Kubernetes.io client binary
+Filename: ./kubectl_1.38.0-1_aarch64.deb
+Size: 10160436
+MD5sum: 4875c48532ccf34c7b5ea4d55573da73
+SHA1: 4b0aa07bda089b7c4c05cf5976b86807909c18ea
+SHA256: b32ca57bb3b0006652ceec46b1ad68bac746cc5f65cf264ae8fd0da8e068a4e9
+
 Package: lfortran-static
 Architecture: aarch64
 Installed-Size: 3000

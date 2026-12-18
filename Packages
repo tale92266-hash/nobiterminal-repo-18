@@ -877,6 +877,19 @@ MD5sum: 25d3d0f3a2a2107b79e1636e6b2bae81
 SHA1: 4fbc25a6d85e5b3fc78c30a85c8c53a253092e2c
 SHA256: d7b6bced926722af8ee86ed51293bdf54efba883da890207e2b0fdc6dab3980a
 
+Package: turbo
+Architecture: aarch64
+Installed-Size: 58204
+Maintainer: @xingguangcuican6666
+Version: 2.11.17-1
+Homepage: https://turborepo.dev/
+Description: High-performance build system for JS/TS
+Filename: ./turbo_2.11.17-1_aarch64.deb
+Size: 16831048
+MD5sum: 3b4fa6f993e5e909ebbe7fa21c481a16
+SHA1: 7fc8b8ffdb114c7ad02ac7fd870df55e568c579d
+SHA256: 9cb61f3a7f9ccc7535e23604986e1465d54cfc512334f89e58ab8a28f4475773
+
 Package: turbopack
 Architecture: aarch64
 Installed-Size: 90964

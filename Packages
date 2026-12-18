@@ -386,6 +386,25 @@ MD5sum: b8fa461b8fabd8550c390825fe96cc78
 SHA1: ea46063be6d1956334288b4cc7ab3a6c4da81255
 SHA256: bbaae3c0e165909d524f602c0ae058d3147b6085f694acd4d595b03b83ee1a27
 
+Package: nodejs
+Architecture: aarch64
+Installed-Size: 51204
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Version: 26.15.0-2
+Homepage: https://nodejs.org/
+Breaks: nodejs-dev
+Depends: libc++, openssl, c-ares, libicu, libsqlite, zlib, libffi
+Conflicts: nodejs-lts, nodejs-current
+Recommends: npm
+Replaces: nodejs-current, nodejs-dev
+Suggests: clang, make, pkg-config, python
+Description: Open Source, cross-platform JavaScript runtime environment
+Filename: ./nodejs_26.15.0-2_aarch64.deb
+Size: 10605164
+MD5sum: 55292f332870e0a0f1345d420a58f655
+SHA1: 8b073f2c5edccf51e612c586b03ba620da1ea514
+SHA256: 5403e6364e428ab575734d14d501e6502629095d8c4e6c6dc395f6a9a44d57c5
+
 Package: oxfmt
 Architecture: aarch64
 Installed-Size: 7248

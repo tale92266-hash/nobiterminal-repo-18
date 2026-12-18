@@ -147,6 +147,21 @@ MD5sum: 9bd44e972608bbc93e1fc7c2176ee65d
 SHA1: 3922c7f462094462b70bbf29f14678342d6045e5
 SHA256: 0ba3aa208fee94b7405e54f816b2b936fe61938af3f9f153483979b1f11a40d7
 
+Package: electrum
+Architecture: all
+Installed-Size: 22192
+Maintainer: @termux
+Version: 4.9.0-1
+Homepage: https://electrum.org
+Depends: python, libsecp256k1, python-pip, python-cryptography
+Conflicts: asciinema (<< 1.4.0-1)
+Description: Electrum is a lightweight Bitcoin wallet
+Filename: ./electrum_4.9.0-1_all.deb
+Size: 5422856
+MD5sum: 21dae413b876b1cb48d743229ba5b6c4
+SHA1: ca7dbc488a1ca3587d1942f87dbeb23d24d0d1bb
+SHA256: b7ea661adb4d7468cf858529b992ed4bf882e6e129c26964bba8948f91a8c17b
+
 Package: elinks
 Architecture: aarch64
 Installed-Size: 1392

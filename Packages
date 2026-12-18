@@ -65,6 +65,62 @@ MD5sum: 5084e996370b101b329a7647ae2033b1
 SHA1: d3d890b4824b28f9f15e7acf7006bf16ad66afd2
 SHA256: 029b067efe3265855d1cb8a8f3c17288436cbe2c9b83ca1e51e5e382ff73d70f
 
+Package: git-credential-manager
+Architecture: aarch64
+Installed-Size: 23564
+Maintainer: @termux
+Version: 3.0.2-5
+Homepage: https://aka.ms/gcm
+Depends: dotnet-host, dotnet-runtime-10.0, git
+Description: Cross-platform Git credential storage for multiple hosting providers
+Filename: ./git-credential-manager_3.0.2-5_aarch64.deb
+Size: 6880532
+MD5sum: 172327e78b5750c3e61955332dee0b2c
+SHA1: 6722a39ab8f872a7327a86cb5c65c5b673312c25
+SHA256: bc5488025ae55a8d05ac6ad563fe5e19810e20ae3af3f88b06a282bced8e3a7e
+
+Package: git-gitk
+Architecture: all
+Installed-Size: 988
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 2.56.1-3
+Homepage: https://git-scm.com/
+Depends: tk, git (= 2.56.1-3)
+Description: Git repository browser
+Filename: ./git-gitk_2.56.1-3_all.deb
+Size: 145504
+MD5sum: 17e43f9f27ee2d21abb619e6c072e1f3
+SHA1: e2e75549926e0133ec55dcd096ba4349e945d6b0
+SHA256: 49bae3fc8a68af1fb7645fa1c30820d1c8c0eda26c0702a08e7b33b0b51a494e
+
+Package: git-gui
+Architecture: all
+Installed-Size: 1564
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 2.56.1-3
+Homepage: https://git-scm.com/
+Depends: tk, git (= 2.56.1-3)
+Description: A graphical interface to Git
+Filename: ./git-gui_2.56.1-3_all.deb
+Size: 215584
+MD5sum: dcd18984dc63bf51cba56d40c185b755
+SHA1: a33217628b87439111ffdc8fc310eb046e7c1daf
+SHA256: e816c74020805c1dff4e55e7680e0a35ee252da6aef3804f2fbeb77d24dea2d6
+
+Package: git-svn
+Architecture: all
+Installed-Size: 320
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 2.56.1-3
+Homepage: https://git-scm.com/
+Depends: subversion-perl, git (= 2.56.1-3)
+Description: Convert between Git and Subversion repositories
+Filename: ./git-svn_2.56.1-3_all.deb
+Size: 75576
+MD5sum: b89ed20022444afd6b974d8cb33c1f08
+SHA1: 73675b05c75c2f4921d0fe0388ad839678cf126f
+SHA256: 43e8970a2af30a286397b4de5a3f6fc054757d53b5fae280260b6957cbd12b4d
+
 Package: git-town
 Architecture: aarch64
 Installed-Size: 26092
@@ -77,6 +133,22 @@ Size: 5152632
 MD5sum: 33e99774dba68ff4b7c069e2825bb4a5
 SHA1: d4b9a8125664f2ffab27b28f64befed99d2a5c32
 SHA256: 7865e3a4880dcafba7288db9709bed4bfa55f79001e71d6a5faae0016defd1dd
+
+Package: git
+Architecture: aarch64
+Installed-Size: 25088
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 2.56.1-3
+Homepage: https://git-scm.com/
+Depends: libcurl, libexpat, libiconv, less, openssl, pcre2, zlib
+Recommends: openssh
+Suggests: perl
+Description: Fast, scalable, distributed revision control system
+Filename: ./git_2.56.1-3_aarch64.deb
+Size: 4576952
+MD5sum: c56c24ea24535beb8090281e3dbc3051
+SHA1: 0906cb3c358060a2725011c7ec5268fbf26717d1
+SHA256: e1840ff5a02fecd62f4b8b6b501d7fc175f73a091629d07a831d45818ec1ce2c
 
 Package: lfortran-static
 Architecture: aarch64

@@ -79,6 +79,21 @@ MD5sum: 5084e996370b101b329a7647ae2033b1
 SHA1: d3d890b4824b28f9f15e7acf7006bf16ad66afd2
 SHA256: 029b067efe3265855d1cb8a8f3c17288436cbe2c9b83ca1e51e5e382ff73d70f
 
+Package: fzf
+Architecture: aarch64
+Installed-Size: 6056
+Maintainer: @termux
+Version: 0.76.0-1
+Homepage: https://junegunn.github.io/fzf/
+Depends: bash, findutils, ncurses-utils
+Suggests: tmux
+Description: Command-line fuzzy finder
+Filename: ./fzf_0.76.0-1_aarch64.deb
+Size: 1661052
+MD5sum: 317eec4bead49ad361bfa99f29c0edba
+SHA1: be150707ee57edbb61a9f5e55b085344b4f11b35
+SHA256: 751b750d9de0c49a330a65d672f1bcb85fdc863d27f5d4dda8ba70a290df39b7
+
 Package: git-credential-manager
 Architecture: aarch64
 Installed-Size: 23564

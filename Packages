@@ -208,6 +208,19 @@ MD5sum: e583a56a69a94d715494fd0ba62898f1
 SHA1: 68b3db2612640ac76ce4a1f3b45aebfed6904141
 SHA256: 05d3bc685e1b91431ec76ceca5c3955862a10a7feb0cb246169b449383517c37
 
+Package: mailpit
+Architecture: aarch64
+Installed-Size: 27176
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 1.35.1-1
+Homepage: https://mailpit.axllent.org
+Description: An email and SMTP testing tool with API for developers
+Filename: ./mailpit_1.35.1-1_aarch64.deb
+Size: 7539304
+MD5sum: fad02bb8eafb170379b70bda5817c14e
+SHA1: 505e497e5b6e6c871b52c94d801ed1abedff3944
+SHA256: 72742446b3b4c4e0bdddc04e7bab6a0eff8083ba97d2d2f9026a261b4b198ced
+
 Package: mariadb-static
 Architecture: aarch64
 Installed-Size: 592

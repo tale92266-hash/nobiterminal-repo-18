@@ -394,6 +394,20 @@ MD5sum: f4ba6c7e5d2c67814e772cf643d1022c
 SHA1: 1fba4315214c002f09c8c5938b7ccaf37780c888
 SHA256: bfbb855bf76ea789e36c7071dbe8afe93171dd963609397b08d260df6c6845bc
 
+Package: sqlcipher
+Architecture: aarch64
+Installed-Size: 5100
+Maintainer: @termux
+Version: 4.22.0-1
+Homepage: https://github.com/sqlcipher/sqlcipher
+Depends: libedit, openssl
+Description: SQLCipher is an SQLite extension that provides 256 bit AES encryption of database files
+Filename: ./sqlcipher_4.22.0-1_aarch64.deb
+Size: 1130968
+MD5sum: 101d125850ffe27c18d0fed53340a6d0
+SHA1: daef70185b124c21d279a7b9276b1d92ddb381f9
+SHA256: daa1e04fa07e8928dfb6f3e0a14dd58857d47250d788c4187cd0491b6058514a
+
 Package: step-cli
 Architecture: aarch64
 Installed-Size: 41140

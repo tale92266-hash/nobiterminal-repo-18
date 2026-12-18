@@ -1059,6 +1059,45 @@ MD5sum: f76615f5948b8990cf248ad8b9a440ee
 SHA1: 64da087c0f9517019eff8ffa39ee22f425d6784a
 SHA256: d9b13556dd4c3fc281a4089a33bc1ebeb6fbe1abf395d7dcc5df6b5d7f52a537
 
+Package: snowflake-client
+Architecture: aarch64
+Installed-Size: 17984
+Maintainer: @termux
+Version: 2.15.5-1
+Homepage: https://snowflake.torproject.org/
+Description: Pluggable Transport using WebRTC, inspired by Flashproxy (Client)
+Filename: ./snowflake-client_2.15.5-1_aarch64.deb
+Size: 4538000
+MD5sum: 2c0badfb3fea33ae1a79442fb1fdbd04
+SHA1: 50bc6d331ea99f6ed4ab10ea397a6a3b95fcde17
+SHA256: 96b502abb02ee24add99781e34fa96b5b9cc9172111ce8ca52128827b0ea4668
+
+Package: snowflake-proxy
+Architecture: aarch64
+Installed-Size: 17572
+Maintainer: @termux
+Version: 2.15.5-1
+Homepage: https://snowflake.torproject.org/
+Description: Pluggable Transport using WebRTC, inspired by Flashproxy (Proxy)
+Filename: ./snowflake-proxy_2.15.5-1_aarch64.deb
+Size: 4462440
+MD5sum: f4f1ffb720093533c3d75651af253637
+SHA1: 366e03fbbcb09adda08e06c186fd28b1b9d47d7e
+SHA256: 7f6182ac81fc2b5e5d2539cbd091757b4e28aa89ec4f17208448e4e97caa08f8
+
+Package: snowflake
+Architecture: aarch64
+Installed-Size: 40
+Maintainer: @termux
+Version: 2.15.5-1
+Homepage: https://snowflake.torproject.org/
+Description: Pluggable Transport using WebRTC, inspired by Flashproxy
+Filename: ./snowflake_2.15.5-1_aarch64.deb
+Size: 1744
+MD5sum: 31d4242d8b5bedff64856631949ab966
+SHA1: 2f7a18d10e7c5508532d7dc2199a5582f0ee5a1c
+SHA256: 60bad5accc4962aefaec646521ae7fbd1da0b190f157f53a7145bd10e746628a
+
 Package: sqlcipher
 Architecture: aarch64
 Installed-Size: 5100

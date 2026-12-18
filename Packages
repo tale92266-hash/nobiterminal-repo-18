@@ -108,6 +108,20 @@ MD5sum: 172327e78b5750c3e61955332dee0b2c
 SHA1: 6722a39ab8f872a7327a86cb5c65c5b673312c25
 SHA256: bc5488025ae55a8d05ac6ad563fe5e19810e20ae3af3f88b06a282bced8e3a7e
 
+Package: git-delta
+Architecture: aarch64
+Installed-Size: 5700
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 0.24.0-1
+Homepage: https://dandavison.github.io/delta/
+Depends: git, libgit2, oniguruma
+Description: A syntax-highlighter for git and diff output
+Filename: ./git-delta_0.24.0-1_aarch64.deb
+Size: 2211284
+MD5sum: 3e50d24d297cfbe8392d2765596199bd
+SHA1: b52749bb9248d8930581e26e83adf39a7a5a455f
+SHA256: 4d82e26e02a343aabdc6c15da2ee4c82e9f8542b40c4e6f30ac9257465f0b2cf
+
 Package: git-gitk
 Architecture: all
 Installed-Size: 988
@@ -193,6 +207,33 @@ MD5sum: cc73fc1728ac031c94b49ddf10c4f2e9
 SHA1: 8b74161f58f43e39d06b70bf4672314a0a146de5
 SHA256: 4d7eea4e3593c1d5b94cd6f407a6fedd8f65869da45450b2a09fa5b88e0cd108
 
+Package: inotify-tools-static
+Architecture: aarch64
+Installed-Size: 24764
+Maintainer: @termux
+Version: 4.26.298-1
+Homepage: https://github.com/rvoicilas/inotify-tools/wiki
+Depends: inotify-tools (= 4.26.298-1)
+Description: Static libraries for inotify-tools
+Filename: ./inotify-tools-static_4.26.298-1_aarch64.deb
+Size: 4303260
+MD5sum: 0a5fd179a1002877cb6d0b435e75479c
+SHA1: 73ef22d67c1170c644098b4a1d04915d3d787c9a
+SHA256: 842989f90c7b18fd433cc589813b6b0a8138aceaf7cad3a8097a6da26d57f02e
+
+Package: inotify-tools
+Architecture: aarch64
+Installed-Size: 1292
+Maintainer: @termux
+Version: 4.26.298-1
+Homepage: https://github.com/rvoicilas/inotify-tools/wiki
+Description: Programs providing a simple interface to inotify
+Filename: ./inotify-tools_4.26.298-1_aarch64.deb
+Size: 304672
+MD5sum: 8da4905d60827b53d24d7d57e75d1f5d
+SHA1: a03bf16be032e125f95bd9576296fe428ba97a7b
+SHA256: c4bf1136daa926324dbf6f3c3efbdd4247f935b19d44d38276464cde602eb668
+
 Package: lfortran-static
 Architecture: aarch64
 Installed-Size: 3000
@@ -221,6 +262,49 @@ Size: 19174420
 MD5sum: 01320cdcb04f21e04978d4ce99c5a465
 SHA1: e756382e614d966cfdc1f492ddb998feab3e43c7
 SHA256: cd247b9ab2b4c9b3baa93dc19d3ebc6d38bd432f7a1b9de20416901c75851944
+
+Package: libjpeg-turbo-progs
+Architecture: aarch64
+Installed-Size: 636
+Maintainer: @termux
+Version: 3.2.2-1
+Homepage: https://libjpeg-turbo.virtualgl.org
+Depends: libjpeg-turbo (= 3.2.2-1)
+Description: Programs for manipulating JPEG files
+Filename: ./libjpeg-turbo-progs_3.2.2-1_aarch64.deb
+Size: 165956
+MD5sum: dfc796d6c0cf8efa5df9d876bb318c56
+SHA1: ff537b1ac4ec4f41a06f5f75a705f77411f67f31
+SHA256: c02f762e7721bc8c7a2a44fe98ba2955b09f1926c1e3d8b2bcc142d6c45b4e08
+
+Package: libjpeg-turbo-static
+Architecture: aarch64
+Installed-Size: 2416
+Maintainer: @termux
+Version: 3.2.2-1
+Homepage: https://libjpeg-turbo.virtualgl.org
+Depends: libjpeg-turbo (= 3.2.2-1)
+Description: Static libraries for libjpeg-turbo
+Filename: ./libjpeg-turbo-static_3.2.2-1_aarch64.deb
+Size: 342148
+MD5sum: 2eb47dd068aee525b0f8c4fe215a1661
+SHA1: 5bac555ea615f4e422b7aec5b5ecd5b3fdae752d
+SHA256: bedb516fce9e2318f2f6c79487b4c9146adc0e2e87bcb849f1a3357f0cfeb096
+
+Package: libjpeg-turbo
+Architecture: aarch64
+Installed-Size: 2308
+Maintainer: @termux
+Version: 3.2.2-1
+Homepage: https://libjpeg-turbo.virtualgl.org
+Breaks: libjpeg-turbo-dev
+Replaces: libjpeg-turbo-dev
+Description: Library for reading and writing JPEG image files
+Filename: ./libjpeg-turbo_3.2.2-1_aarch64.deb
+Size: 457028
+MD5sum: 8c13660a3fa19d994c7a58c5d7322f1d
+SHA1: 4d81158d4cc4175a02949344a79619d77ee68c53
+SHA256: 3eb21c06ca014c7a053ce7afd1fa0536a9bec7332f443deffcdbe653f5c64928
 
 Package: libsoup3
 Architecture: aarch64
@@ -414,6 +498,20 @@ Size: 1856272
 MD5sum: ef1c064cce3df9cfde940711ace8eef6
 SHA1: 6936b990fc61ddc85e5fffa3470efeed6ae1b755
 SHA256: 3139a72c09d997d550e0b8205a34fccf8401d0801716feb2c17c996e4946ea98
+
+Package: nano
+Architecture: aarch64
+Installed-Size: 1048
+Maintainer: @termux
+Version: 9.4-1
+Homepage: https://www.nano-editor.org/
+Depends: libandroid-support, ncurses, libmagic
+Description: Small, free and friendly text editor
+Filename: ./nano_9.4-1_aarch64.deb
+Size: 243448
+MD5sum: d1732154602d33a062d61fd845b56899
+SHA1: 24ce4b0e92498e6ea4778276555ba373ef3f96d1
+SHA256: 5f682369978ccbcc35daed1112af3315fd95a4af0923588f1d1c0a07d8adb42e
 
 Package: neovim-nightly
 Architecture: aarch64
@@ -664,6 +762,20 @@ MD5sum: ccebe915f9d34aca07653a023c05afad
 SHA1: 036aec2a2f296611c3c978c31293770f14e496fc
 SHA256: 3ebfee8abaf11be1bb35dcc0c65d8ba1c68843abd532c5ef1f819ad583533432
 
+Package: txr
+Architecture: aarch64
+Installed-Size: 4408
+Maintainer: Jules Amonith <examosa@fastmail.com>
+Version: 305-1
+Homepage: https://www.nongnu.org/txr/
+Depends: libffi, zlib
+Description: Data munging language and pattern matching tool
+Filename: ./txr_305-1_aarch64.deb
+Size: 1423016
+MD5sum: 359c8c59c5d5baf956fe7ed0e26fca09
+SHA1: d27c8c75eb4e7b8f198b81c457369c321c5d6d5c
+SHA256: e86e36c3d160fa639cfc0492775a526af743683d2799656ae4e9c8151afb399b
+
 Package: vale
 Architecture: aarch64
 Installed-Size: 35208
@@ -676,6 +788,19 @@ Size: 9407540
 MD5sum: 1cd63863afd732e1d1dca93bba81debb
 SHA1: cd51296c3b23b7888b85e14bf03ee2bac3064180
 SHA256: 34615d2bc6fb6b226ac66201864fde363ffa4193bb4fd55ab97840320dbec9f7
+
+Package: viu
+Architecture: aarch64
+Installed-Size: 4072
+Maintainer: @termux
+Version: 1.7.0-1
+Homepage: https://github.com/atanunq/viu
+Description: Terminal image viewer with native support for iTerm and Kitty
+Filename: ./viu_1.7.0-1_aarch64.deb
+Size: 1169364
+MD5sum: b223856324bf19f33e9ec5ccfc8b5592
+SHA1: 3b797cffa754128bb7406453228eac94bea941ab
+SHA256: 2cf48168a2f8c5159dbcf49914d2305e922bdbf555c3ae82f9c33c0753403a8a
 
 Package: yosys
 Architecture: aarch64

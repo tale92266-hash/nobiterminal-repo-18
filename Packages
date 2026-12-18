@@ -1,3 +1,17 @@
+Package: acr
+Architecture: all
+Installed-Size: 416
+Maintainer: @termux
+Version: 2.3.0-1
+Homepage: https://github.com/radareorg/acr
+Depends: dash
+Description: A fully compatible autoconf replacement
+Filename: ./acr_2.3.0-1_all.deb
+Size: 53012
+MD5sum: 444d5624320592cce817c925353dcf69
+SHA1: 02ee0449649dfb18ce20320b6cfb670452a95192
+SHA256: 1abc4974232fa8cb303466f3d7abf2d4400c774f7e9c41b2bb78699c21fb3858
+
 Package: air
 Architecture: aarch64
 Installed-Size: 8372

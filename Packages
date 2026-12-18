@@ -320,6 +320,19 @@ MD5sum: 8da4905d60827b53d24d7d57e75d1f5d
 SHA1: a03bf16be032e125f95bd9576296fe428ba97a7b
 SHA256: c4bf1136daa926324dbf6f3c3efbdd4247f935b19d44d38276464cde602eb668
 
+Package: jfrog-cli
+Architecture: aarch64
+Installed-Size: 67604
+Maintainer: @termux
+Version: 2.138.1-1
+Homepage: https://jfrog.com/getcli
+Description: A CLI for JFrog products
+Filename: ./jfrog-cli_2.138.1-1_aarch64.deb
+Size: 20038860
+MD5sum: 15281283f6e34331120c2d2a7c65d573
+SHA1: 30376856b6069da04ab0e3ca7e30d350cb43b209
+SHA256: 90971966afc52db6e88882546a1df8f79ec0b1e8158415bdebc452c38b9a8f7b
+
 Package: kew
 Architecture: aarch64
 Installed-Size: 1464

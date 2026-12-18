@@ -179,6 +179,20 @@ MD5sum: c56c24ea24535beb8090281e3dbc3051
 SHA1: 0906cb3c358060a2725011c7ec5268fbf26717d1
 SHA256: e1840ff5a02fecd62f4b8b6b501d7fc175f73a091629d07a831d45818ec1ce2c
 
+Package: hk
+Architecture: aarch64
+Installed-Size: 28092
+Maintainer: @termux
+Version: 2.17.0-1
+Homepage: https://hk.jdx.dev/
+Depends: git, zlib
+Description: A tool for managing git hooks
+Filename: ./hk_2.17.0-1_aarch64.deb
+Size: 7516432
+MD5sum: cc73fc1728ac031c94b49ddf10c4f2e9
+SHA1: 8b74161f58f43e39d06b70bf4672314a0a146de5
+SHA256: 4d7eea4e3593c1d5b94cd6f407a6fedd8f65869da45450b2a09fa5b88e0cd108
+
 Package: lfortran-static
 Architecture: aarch64
 Installed-Size: 3000

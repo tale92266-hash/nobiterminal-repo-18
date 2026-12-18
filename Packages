@@ -52,6 +52,20 @@ MD5sum: b6bcb58b806ea6cce91561a772ecbcf4
 SHA1: 56da1568584dec7cd5216fce6f051b38e174eaaa
 SHA256: 60f799f21fdcb5ffebb5ff2036a57b1bd307399985e6b172b451525a9bf2a7cb
 
+Package: elinks
+Architecture: aarch64
+Installed-Size: 1392
+Maintainer: @termux
+Version: 0.20.1.1-1
+Homepage: https://github.com/rkd77/elinks
+Depends: libandroid-execinfo, libexpat, libiconv, libidn, openssl, libbz2, zlib
+Description: Full-Featured Text WWW Browser
+Filename: ./elinks_0.20.1.1-1_aarch64.deb
+Size: 417096
+MD5sum: f6ccc847694f19ba017142fe3468bb39
+SHA1: 5bbe8bca9dee4673c6ef83778721c042ea417ef8
+SHA256: 9514d72930af0af49698f44ab1d2a89867ed7dfe3b85f147a90c679303ffd758
+
 Package: flyctl
 Architecture: aarch64
 Installed-Size: 82848

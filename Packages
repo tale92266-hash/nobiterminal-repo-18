@@ -252,6 +252,22 @@ MD5sum: 86c9e742e1dd00a24a9e3c3519a0db83
 SHA1: 1ab1df00cfc26fa81b724afcf5891c960c6d1a89
 SHA256: 6a943e0bb22cd2f4d4fbf3fb86a086340dacec1392abe6dba38ac1c1827846b8
 
+Package: memcached
+Architecture: aarch64
+Installed-Size: 512
+Maintainer: @termux
+Version: 1.6.47-1
+Homepage: https://memcached.org/
+Breaks: memcached-dev
+Depends: libevent, libsasl
+Replaces: memcached-dev
+Description: Free & open source, high-performance, distributed memory object caching system
+Filename: ./memcached_1.6.47-1_aarch64.deb
+Size: 142704
+MD5sum: 80fb6d8c939955a303288c26a5932ca7
+SHA1: 709e368984ea3e92695a856883df21335d60e5cb
+SHA256: 49053703fc4f740d35217748df5e7b747ef74a73ed7d680daab74d46e3588a5e
+
 Package: minizinc-static
 Architecture: aarch64
 Installed-Size: 21636

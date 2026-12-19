@@ -133,6 +133,35 @@ MD5sum: 9ebb4018d69232f59625a44582aafab0
 SHA1: 29cfad071c71bd73c17186c236e2a05fea1fed99
 SHA256: 3e9a76dc36dc3763419cd76696c8ee2a3f3914494355e66b3d16ccd12448c5bf
 
+Package: cmake-curses-gui
+Architecture: aarch64
+Installed-Size: 10016
+Maintainer: @termux
+Version: 4.5.2-1
+Homepage: https://cmake.org/
+Depends: ncurses-ui-libs, cmake (= 4.5.2-1)
+Description: Curses based user interface for CMake (ccmake)
+Filename: ./cmake-curses-gui_4.5.2-1_aarch64.deb
+Size: 2618912
+MD5sum: 9d36f1c4c8ff6d34a00263d48101e83b
+SHA1: 6cab58834ed992303d0de4e3d3958b289d5c3343
+SHA256: a7e3d4f52d461d3dab6f178926005b4a99b92bb733ebf1357a65ec6fc89342b7
+
+Package: cmake
+Architecture: aarch64
+Installed-Size: 58528
+Maintainer: @termux
+Version: 4.5.2-1
+Homepage: https://cmake.org/
+Depends: libarchive, libc++, libcurl, libexpat, jsoncpp, libuv, rhash, zlib, libandroid-execinfo
+Recommends: clang, make
+Description: Family of tools designed to build, test and package software
+Filename: ./cmake_4.5.2-1_aarch64.deb
+Size: 11210088
+MD5sum: bba29165f47ef623d9f466857b1040f6
+SHA1: 4186a1464d3e64806751d076579c0d7048d23d7c
+SHA256: eaedce2dfb347385332d54e531f2124cba39dada6bf20d62014b1c444d7fecc3
+
 Package: codon
 Architecture: aarch64
 Installed-Size: 220872

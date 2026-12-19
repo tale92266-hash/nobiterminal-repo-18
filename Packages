@@ -807,6 +807,21 @@ MD5sum: ae336e4dbb9d9e6a38614b0ece673437
 SHA1: 9791d558eb341f40c49193f7a798bf23f754065c
 SHA256: efbcd08662796599d935fe3a85e9a0b013d05a35a5ddb2af2a19feab90ee5d76
 
+Package: keychain
+Architecture: all
+Installed-Size: 160
+Maintainer: @termux
+Version: 3.0.12-1
+Homepage: https://kernel-seeds.org/projects/keychain/
+Depends: python
+Suggests: gnupg, openssh
+Description: Keychain manager for ssh-agent and gpg-agent
+Filename: ./keychain_3.0.12-1_all.deb
+Size: 120580
+MD5sum: 14884181d87fca5f31a81bf05d9577b9
+SHA1: 73f419fe6c843ac591955ca6003e581ad72a6e7c
+SHA256: 3858563933a77567197459cffa18d638093b7d3083e8f20de71c17b732594b73
+
 Package: kubectl
 Architecture: aarch64
 Installed-Size: 60316

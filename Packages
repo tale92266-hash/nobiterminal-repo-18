@@ -579,6 +579,21 @@ MD5sum: d9cdcc18e8e86873edf02d43edee52ea
 SHA1: 800f22f077f8cd601aea12cf399175f11e639ec4
 SHA256: d8e520ca7148135a31efec480acd24423fbd2ff4d5fcb8a49784f1a2668a17c5
 
+Package: gopass
+Architecture: aarch64
+Installed-Size: 29892
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 1.18.0-1
+Homepage: https://github.com/gopasspw/gopass
+Depends: git, gnupg
+Suggests: termux-api, openssh
+Description: The slightly more awesome standard unix password manager for teams
+Filename: ./gopass_1.18.0-1_aarch64.deb
+Size: 8827220
+MD5sum: 8ab1ba66ff26130230beca5902bdf78e
+SHA1: 748a22abe81554cca90f9b7ebf778a8662e6604f
+SHA256: d572672169e60e6e7095fd37d8e8b28e85bf441b4d8554fd274e305f0d9967ce
+
 Package: graphicsmagick-static
 Architecture: aarch64
 Installed-Size: 5288

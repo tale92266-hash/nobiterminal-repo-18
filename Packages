@@ -51,6 +51,19 @@ MD5sum: b5b2c94cc83299a14b5141febe4a4fb2
 SHA1: b6c376c7b1643264744ce51f93597daa786334b2
 SHA256: 63758a03dee31e6ac143dcd2651380d8508cf94645353c49ee59c5b090e712f9
 
+Package: antiword
+Architecture: aarch64
+Installed-Size: 608
+Maintainer: @termux
+Version: 0.38.2-1
+Homepage: https://github.com/grobian/antiword
+Description: A free MS Word reader
+Filename: ./antiword_0.38.2-1_aarch64.deb
+Size: 92116
+MD5sum: 590013135693f81b422aa7ee76eab931
+SHA1: e1e5b0c19d393e08e685c86be262ee8bbd3727b3
+SHA256: 71007b80238e7cdd5a2badb3f479bbfea1d841fd6710892ca30ed6a8f771e3c3
+
 Package: azure-dev-cli
 Architecture: aarch64
 Installed-Size: 62944

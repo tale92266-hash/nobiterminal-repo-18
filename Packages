@@ -422,6 +422,36 @@ MD5sum: c56c24ea24535beb8090281e3dbc3051
 SHA1: 0906cb3c358060a2725011c7ec5268fbf26717d1
 SHA256: e1840ff5a02fecd62f4b8b6b501d7fc175f73a091629d07a831d45818ec1ce2c
 
+Package: glib-cross
+Architecture: all
+Installed-Size: 83968
+Maintainer: @termux
+Version: 2.90.3-1
+Homepage: https://developer.gnome.org/glib/
+Depends: glib (= 2.90.3-1)
+Description: glib for host (NOT for Termux)
+Filename: ./glib-cross_2.90.3-1_all.deb
+Size: 13305240
+MD5sum: a8e5ce828dc6e4eccb1d12b7c7d1fcf7
+SHA1: aaaf3fa70195c33e6eeae5c791b8c0cce9410d6a
+SHA256: 7e8b1f794b9c4b052e6adecc54b7693fee821022b56e511a527a9edb2f686686
+
+Package: glib
+Architecture: aarch64
+Installed-Size: 20956
+Maintainer: @termux
+Version: 2.90.3-1
+Homepage: https://developer.gnome.org/glib/
+Breaks: glib-dev, glib-bin
+Depends: libandroid-support, libffi, libiconv, pcre2, resolv-conf, zlib, python
+Replaces: glib-dev, glib-bin
+Description: Library providing core building blocks for libraries and applications written in C
+Filename: ./glib_2.90.3-1_aarch64.deb
+Size: 2574620
+MD5sum: ee6c3826057cf45e1f2b2c18e3072d53
+SHA1: d36ccb94790e13ca3524d0bbba91c01c67c06c51
+SHA256: 4cc4ae61f925c28b3ea65da24f3d9e4359f97bca0680e55109aa1fe2fefeb711
+
 Package: gomuks
 Architecture: aarch64
 Installed-Size: 24600

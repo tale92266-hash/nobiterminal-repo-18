@@ -38,6 +38,19 @@ MD5sum: 32ca6e8d6e38b531d84ac6c1822bdcf2
 SHA1: f3b22db8b53b75cc17c422cb7de69bb503ee7d09
 SHA256: 1aa16c2b2c162651aeb6ec9ed8ab314b784c722d451a7b9274fe538b847b3db6
 
+Package: air
+Architecture: aarch64
+Installed-Size: 8380
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 1.68.0-1
+Homepage: https://github.com/air-verse/air
+Description: Live reload for Go apps - rebuilds and restarts your binary on file change
+Filename: ./air_1.68.0-1_aarch64.deb
+Size: 2463152
+MD5sum: b5b2c94cc83299a14b5141febe4a4fb2
+SHA1: b6c376c7b1643264744ce51f93597daa786334b2
+SHA256: 63758a03dee31e6ac143dcd2651380d8508cf94645353c49ee59c5b090e712f9
+
 Package: azure-dev-cli
 Architecture: aarch64
 Installed-Size: 62944
@@ -351,6 +364,20 @@ MD5sum: 3e50d24d297cfbe8392d2765596199bd
 SHA1: b52749bb9248d8930581e26e83adf39a7a5a455f
 SHA256: 4d82e26e02a343aabdc6c15da2ee4c82e9f8542b40c4e6f30ac9257465f0b2cf
 
+Package: git-delta
+Architecture: aarch64
+Installed-Size: 5712
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 0.25.0-1
+Homepage: https://dandavison.github.io/delta/
+Depends: git, libgit2, oniguruma
+Description: A syntax-highlighter for git and diff output
+Filename: ./git-delta_0.25.0-1_aarch64.deb
+Size: 2209036
+MD5sum: 23733c4fde7056833fe64f84cbef7e62
+SHA1: 2cc93a9dbd95588ba129f42cb9163ee8e6d82fcd
+SHA256: fa4595c2850419f912170699b20768e88a7a53ce31a732a6685354825c3b2635
+
 Package: git-gitk
 Architecture: all
 Installed-Size: 988
@@ -495,6 +522,20 @@ Size: 2236420
 MD5sum: 0bfcfa531a263f4d14c0d7974e04cfb6
 SHA1: 0d46cab25c2cb9057b34e15ca3db2ed58f0eb39b
 SHA256: a4701d8951800c97a03a20b17c2f7a62a1417712004680fa7cab3a1fe37ee1c1
+
+Package: haproxy
+Architecture: aarch64
+Installed-Size: 6772
+Maintainer: @termux
+Version: 3.5.1-1
+Homepage: https://www.haproxy.org/
+Depends: lua53, openssl, pcre2, zlib
+Description: The Reliable, High Performance TCP/HTTP Load Balancer
+Filename: ./haproxy_3.5.1-1_aarch64.deb
+Size: 1820452
+MD5sum: c70747fe6b525b4487bf9d43f363229d
+SHA1: c28d8d52055ee785f85dfcfa3c8114fbb0f58b60
+SHA256: eae65cf32799e82eb4816f0d366a988b095b1c7fcece092b4d5a29d425edec6e
 
 Package: hcl
 Architecture: aarch64
@@ -753,6 +794,19 @@ MD5sum: 52c970924a042adffffaafe46a0d181c
 SHA1: 062c768e785b340586fe5550960bd718783e16c1
 SHA256: 673a0f0b1d0979f6a16aaeda3127779b48290e989f78888b9248061fc36dad97
 
+Package: luau
+Architecture: aarch64
+Installed-Size: 14744
+Maintainer: @CosmyBeyondStars
+Version: 0.751-1
+Homepage: https://github.com/luau-lang/luau
+Description: A small, fast, and embeddable programming language based on Lua with a gradual type system.
+Filename: ./luau_0.751-1_aarch64.deb
+Size: 2451404
+MD5sum: 86db0640c2075eb1ee614a2506dcba14
+SHA1: 4fff8e66342edf72425969eaba5a411f529481c6
+SHA256: 3a449b7b44833bee5d4dafe38abcac2bc24caf98661afc69443df006e6cacac0
+
 Package: lux-cli
 Architecture: aarch64
 Installed-Size: 36372
@@ -886,6 +940,21 @@ Size: 2618892
 MD5sum: b8fa461b8fabd8550c390825fe96cc78
 SHA1: ea46063be6d1956334288b4cc7ab3a6c4da81255
 SHA256: bbaae3c0e165909d524f602c0ae058d3147b6085f694acd4d595b03b83ee1a27
+
+Package: moor
+Architecture: aarch64
+Installed-Size: 24064
+Maintainer: @termux
+Version: 2.19.10-1
+Homepage: https://github.com/walles/moor
+Conflicts: moar
+Replaces: moar
+Description: A pager designed to just do the right thing without any configuration
+Filename: ./moor_2.19.10-1_aarch64.deb
+Size: 4680916
+MD5sum: 421ef233ac15950ed50c7f46b7c4d3c0
+SHA1: 8814170766f701d461c2f74947e2f2727dbdc524
+SHA256: c3dc2907e3d5d87e1303c9b22e97c1701121b1d54e002649d4265ecd762d3d64
 
 Package: nala
 Architecture: aarch64
@@ -1421,6 +1490,19 @@ Size: 1169364
 MD5sum: b223856324bf19f33e9ec5ccfc8b5592
 SHA1: 3b797cffa754128bb7406453228eac94bea941ab
 SHA256: 2cf48168a2f8c5159dbcf49914d2305e922bdbf555c3ae82f9c33c0753403a8a
+
+Package: viu
+Architecture: aarch64
+Installed-Size: 3916
+Maintainer: @termux
+Version: 1.8.0-1
+Homepage: https://github.com/atanunq/viu
+Description: Terminal image viewer with native support for iTerm and Kitty
+Filename: ./viu_1.8.0-1_aarch64.deb
+Size: 1128040
+MD5sum: ee368459808e1cca6ba34680ad116f4a
+SHA1: bceff747b4c0a5591e3442fcb898caa76eda6467
+SHA256: 139228a5c46de2ba10e370d6a2e8764d9f27d61284801be5db57af7f2457d1d2
 
 Package: wasmtime
 Architecture: aarch64

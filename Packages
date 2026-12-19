@@ -1555,6 +1555,20 @@ MD5sum: a87f11be00219d0d4ca3322c27db8c92
 SHA1: 33cfb9b78241a89a425df0239dd8d21bbaec785c
 SHA256: 67ce0de0384e5133199208b40f9e212d124a4f243f75fe96ac5ee1f61ff34b09
 
+Package: python-sabyenc3
+Architecture: aarch64
+Installed-Size: 1304
+Maintainer: @termux
+Version: 10.6.0-1
+Homepage: https://github.com/sabnzbd/sabctools
+Depends: libc++, python
+Description: C implementations of functions for use within SABnzbd
+Filename: ./python-sabyenc3_10.6.0-1_aarch64.deb
+Size: 379916
+MD5sum: 1642f340c37529ea51b41a1ab3dcbef9
+SHA1: e1b2bba471c989e91190634bfcb011a61a0182b5
+SHA256: 6a7d239c28538b82edcc2fc2ea28e5f24b9d284bee4bf73f52cd2431e7b092f9
+
 Package: rabbitmq-server
 Architecture: all
 Installed-Size: 67400

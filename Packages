@@ -1325,6 +1325,25 @@ MD5sum: 55292f332870e0a0f1345d420a58f655
 SHA1: 8b073f2c5edccf51e612c586b03ba620da1ea514
 SHA256: 5403e6364e428ab575734d14d501e6502629095d8c4e6c6dc395f6a9a44d57c5
 
+Package: nodejs
+Architecture: aarch64
+Installed-Size: 51492
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Version: 26.15.1-1
+Homepage: https://nodejs.org/
+Breaks: nodejs-dev
+Depends: libc++, openssl, c-ares, libicu, libsqlite, zlib, libffi
+Conflicts: nodejs-lts, nodejs-current
+Recommends: npm
+Replaces: nodejs-current, nodejs-dev
+Suggests: clang, make, pkg-config, python
+Description: Open Source, cross-platform JavaScript runtime environment
+Filename: ./nodejs_26.15.1-1_aarch64.deb
+Size: 10682228
+MD5sum: 34827a60d90093aaa5581c11f0b2b9e9
+SHA1: 09817547c231700202e8f169c3862b7e94d8b554
+SHA256: 8703abf2069f3ad5b3435ae253cfc3a1b50ac9e31de47c767a89d5d5da79f4e6
+
 Package: opentofu
 Architecture: aarch64
 Installed-Size: 113524

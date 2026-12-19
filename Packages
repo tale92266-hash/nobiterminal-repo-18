@@ -189,6 +189,20 @@ MD5sum: b6bcb58b806ea6cce91561a772ecbcf4
 SHA1: 56da1568584dec7cd5216fce6f051b38e174eaaa
 SHA256: 60f799f21fdcb5ffebb5ff2036a57b1bd307399985e6b172b451525a9bf2a7cb
 
+Package: ctranslate2
+Architecture: aarch64
+Installed-Size: 4596
+Maintainer: @termux
+Version: 4.9.4-1
+Homepage: https://github.com/OpenNMT/CTranslate2
+Depends: libandroid-posix-semaphore, libopenblas, libc++, python
+Description: A fast inference engine for Transformer models
+Filename: ./ctranslate2_4.9.4-1_aarch64.deb
+Size: 843268
+MD5sum: fc56babf69c728a61c1acb1ea75f29cf
+SHA1: c0f22ba64a44b20af33930b8b530031c8f7abe5c
+SHA256: 8d4436fe31f99407ebc939e30013730ffb603d95afc86071145c768a9c4226aa
+
 Package: dnsutils
 Architecture: aarch64
 Installed-Size: 6896
@@ -260,6 +274,35 @@ MD5sum: 34b086b98ce1a3f34ab014331cae9cb1
 SHA1: 32cf75e9fb587478d24d9fd719aeb68494d140a5
 SHA256: 4bfc54cef73df4f81b0e04dbac692677627f6b21ced9c6b6d0bb7427c5b7ead7
 
+Package: fcgi-static
+Architecture: aarch64
+Installed-Size: 120
+Maintainer: @termux
+Version: 2.4.11-1
+Homepage: https://fastcgi-archives.github.io/
+Depends: fcgi (= 2.4.11-1)
+Description: Static libraries for fcgi
+Filename: ./fcgi-static_2.4.11-1_aarch64.deb
+Size: 20744
+MD5sum: 2fe4e55471e41c7a817d105c5666a267
+SHA1: cb943c6a61faabccd9e1ad83c16927a9639ee8f5
+SHA256: c676ee62e71fa6156902d1a71200776cefb42045d5cad215f4b36ca67f1a5ee0
+
+Package: fcgi
+Architecture: aarch64
+Installed-Size: 256
+Maintainer: @termux
+Version: 2.4.11-1
+Homepage: https://fastcgi-archives.github.io/
+Breaks: fcgi-dev
+Replaces: fcgi-dev
+Description: A language independent, high performant extension to CGI
+Filename: ./fcgi_2.4.11-1_aarch64.deb
+Size: 53132
+MD5sum: 1606535ccfaea48ddfd37efafe633499
+SHA1: 60c4070b526b69514740fe48dbb6dbf566320456
+SHA256: d7e651e83b2d51cb012062d2a5b7880131c7d1e419eb4a30e074c13457a51af7
+
 Package: ffmpeg
 Architecture: aarch64
 Installed-Size: 38580
@@ -291,6 +334,20 @@ MD5sum: e1c94ee81b138c8b820506d61946e660
 SHA1: 724dcc1b30ae038cae4af0e3c39fba80e1704cd3
 SHA256: fb5f6c3691588b1c91cad0376dcb7b003697db9c09848248227e772f7e04aa4b
 
+Package: flex-static
+Architecture: aarch64
+Installed-Size: 36
+Maintainer: @termux
+Version: 2.7.24-1
+Homepage: https://github.com/westes/flex
+Depends: flex (= 2.7.24-1)
+Description: Static libraries for flex
+Filename: ./flex-static_2.7.24-1_aarch64.deb
+Size: 1900
+MD5sum: a5595aa634ef4e07ac390e7381a35fb5
+SHA1: d34c81431d928cc6223034c1135823dff1c0ca41
+SHA256: 77a792caea3b26d23198e5f8de4fa4c24d1ff8d5da0e65fa67de012ac3097a3a
+
 Package: flex
 Architecture: aarch64
 Installed-Size: 1324
@@ -306,6 +363,22 @@ Size: 255428
 MD5sum: b7eb0fb986f6e6893518c25074b84849
 SHA1: 16419ed4a33f0b24f50fd974de2ee1df89030361
 SHA256: c4a586c58c36e06e6f384297a751014012ca9ce4db0e3aaaf4bc2f76b0599c06
+
+Package: flex
+Architecture: aarch64
+Installed-Size: 1324
+Maintainer: @termux
+Version: 2.7.24-1
+Homepage: https://github.com/westes/flex
+Depends: m4
+Conflicts: flex-dev
+Replaces: flex-dev
+Description: Fast lexical analyser generator
+Filename: ./flex_2.7.24-1_aarch64.deb
+Size: 254248
+MD5sum: d2a9fb573fec13dba340473a0074a48b
+SHA1: 81149e8a87bd6075eb88ed0257a63272adbf820e
+SHA256: 734b46ace8f99fa76d75985a73df822d01d3e315b8628e77ae784f6459709110
 
 Package: flyctl
 Architecture: aarch64
@@ -633,6 +706,36 @@ Size: 304672
 MD5sum: 8da4905d60827b53d24d7d57e75d1f5d
 SHA1: a03bf16be032e125f95bd9576296fe428ba97a7b
 SHA256: c4bf1136daa926324dbf6f3c3efbdd4247f935b19d44d38276464cde602eb668
+
+Package: iperf3-static
+Architecture: aarch64
+Installed-Size: 344
+Maintainer: @termux
+Version: 3.22.2-1
+Homepage: https://github.com/esnet/iperf
+Depends: iperf3 (= 3.22.2-1)
+Description: Static libraries for iperf3
+Filename: ./iperf3-static_3.22.2-1_aarch64.deb
+Size: 72020
+MD5sum: bee7a3b77f2dd1a7153cf1e07f47c95e
+SHA1: 01002c61ff942693ea67ad2f8c6004c0db1c74a1
+SHA256: 243cd56856aac3a9a916eb6a0620b79d4bf93e183acceb2185a8b084cdb9dded
+
+Package: iperf3
+Architecture: aarch64
+Installed-Size: 308
+Maintainer: @termux
+Version: 3.22.2-1
+Homepage: https://github.com/esnet/iperf
+Breaks: iperf3-dev
+Depends: openssl
+Replaces: iperf3-dev
+Description: TCP, UDP, and SCTP network bandwidth measurement tool
+Filename: ./iperf3_3.22.2-1_aarch64.deb
+Size: 83912
+MD5sum: 2602b2e30db918e07deefa2ddd8940d7
+SHA1: 4059d98c0faa6d4a241ae9ec8781614158858b55
+SHA256: d2068776a36e2530f8452a1421403e76ff6c0bfe1272046554763179f01fd1d8
 
 Package: jackett
 Architecture: aarch64
@@ -1149,6 +1252,20 @@ MD5sum: 3eca2dfb9d8d56458f345331789f8391
 SHA1: 55fea4782b00d6e0b7df5d48eb5dcaac73e7d6ad
 SHA256: aec206ed05b9f4479bcebda8ce5d4496c2607ee712775e604fe36b96fde295b8
 
+Package: pkgfile
+Architecture: aarch64
+Installed-Size: 360
+Maintainer: @termux
+Version: 28-1
+Homepage: https://github.com/falconindy/pkgfile
+Depends: libandroid-glob, libandroid-utimes, libarchive, libcurl, pcre2
+Description: An alpm .files metadata explorer
+Filename: ./pkgfile_28-1_aarch64.deb
+Size: 83772
+MD5sum: 60874323890786de74c8ddcc8daaf754
+SHA1: 0bb89051ea1af18af10ac6c80d69002a304d6d5d
+SHA256: 600278b3e6d2f245f876a15b90c88b32880d6dee5ebc8c8686e2ebb14bbecacd
+
 Package: pnpm
 Architecture: aarch64
 Installed-Size: 51404
@@ -1220,6 +1337,20 @@ Size: 13605604
 MD5sum: e2a54a6e2792329cee159c24ed5926c6
 SHA1: c595e342b897a901c740ca7f425f44ba66bc8eae
 SHA256: c4ef134394458b6b29039126d8bd8e79486cfabb008d127375851295ab6ba043
+
+Package: python-ctranslate2
+Architecture: aarch64
+Installed-Size: 1652
+Maintainer: @termux
+Version: 4.9.4-1
+Homepage: https://github.com/OpenNMT/CTranslate2
+Depends: python, python-numpy, python-pip, ctranslate2 (= 4.9.4-1)
+Description: Python bindings for CTranslate2
+Filename: ./python-ctranslate2_4.9.4-1_aarch64.deb
+Size: 279628
+MD5sum: 4d2e597c71c1b41f47b9d16e0d57e84c
+SHA1: 77383edadb80a1e262ec0b5722ddcf0417869195
+SHA256: 5a1f7e95944b21fe4030883955545eaf3975c4da3d02682ec777b65fdf0e7602
 
 Package: python-grpcio
 Architecture: aarch64
@@ -1355,6 +1486,20 @@ Size: 1130968
 MD5sum: 101d125850ffe27c18d0fed53340a6d0
 SHA1: daef70185b124c21d279a7b9276b1d92ddb381f9
 SHA256: daa1e04fa07e8928dfb6f3e0a14dd58857d47250d788c4187cd0491b6058514a
+
+Package: sslscan
+Architecture: aarch64
+Installed-Size: 196
+Maintainer: @termux
+Version: 2.2.5-1
+Homepage: https://github.com/rbsec/sslscan
+Depends: openssl (>= 3.5.0)
+Description: Utility to discover supported cipher suites on SSL/TLS enabled servers
+Filename: ./sslscan_2.2.5-1_aarch64.deb
+Size: 42820
+MD5sum: 01228bbe945befa06afc436df879cae7
+SHA1: 1ef2030538ceae32d2b4b3d5c84bdb86979380cd
+SHA256: 769820f1978a7dfeaad0ff0b4a4528fa0825f3bb0ae73f69aa0d773eff3cfe65
 
 Package: step-cli
 Architecture: aarch64

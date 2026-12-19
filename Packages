@@ -247,6 +247,19 @@ MD5sum: f6ccc847694f19ba017142fe3468bb39
 SHA1: 5bbe8bca9dee4673c6ef83778721c042ea417ef8
 SHA256: 9514d72930af0af49698f44ab1d2a89867ed7dfe3b85f147a90c679303ffd758
 
+Package: fastfetch
+Architecture: aarch64
+Installed-Size: 3720
+Maintainer: @termux
+Version: 2.73.0-1
+Homepage: https://github.com/fastfetch-cli/fastfetch
+Description: A maintained, feature-rich and performance oriented, neofetch like system information tool
+Filename: ./fastfetch_2.73.0-1_aarch64.deb
+Size: 658084
+MD5sum: 34b086b98ce1a3f34ab014331cae9cb1
+SHA1: 32cf75e9fb587478d24d9fd719aeb68494d140a5
+SHA256: 4bfc54cef73df4f81b0e04dbac692677627f6b21ced9c6b6d0bb7427c5b7ead7
+
 Package: ffmpeg
 Architecture: aarch64
 Installed-Size: 38580
@@ -563,6 +576,36 @@ Size: 7516432
 MD5sum: cc73fc1728ac031c94b49ddf10c4f2e9
 SHA1: 8b74161f58f43e39d06b70bf4672314a0a146de5
 SHA256: 4d7eea4e3593c1d5b94cd6f407a6fedd8f65869da45450b2a09fa5b88e0cd108
+
+Package: imagemagick-static
+Architecture: aarch64
+Installed-Size: 10140
+Maintainer: @termux
+Version: 7.1.2.38-2
+Homepage: https://www.imagemagick.org/
+Depends: imagemagick (= 7.1.2.38-2)
+Description: Static libraries for imagemagick
+Filename: ./imagemagick-static_7.1.2.38-2_aarch64.deb
+Size: 2021960
+MD5sum: 96664efd4c8b1c1e9071601d8f1cb34b
+SHA1: ba13dc78a326280c98da78741ef7c35c46cb72e5
+SHA256: c5166c6d33c3ddba7a5b31845ef0f516c967c55bb7aa33c096fe5c1b12db71c3
+
+Package: imagemagick
+Architecture: aarch64
+Installed-Size: 18524
+Maintainer: @termux
+Version: 7.1.2.38-2
+Homepage: https://www.imagemagick.org/
+Breaks: imagemagick-dev, imagemagick-x
+Depends: djvulibre, fftw, fontconfig, freetype, gdk-pixbuf, ghostscript, glib, graphviz, harfbuzz, imath, jbig2dec, libandroid-support, libbz2, libc++, libcairo, libheif, libjpeg-turbo, libjxl, liblqr, libltdl, liblzma, libpng, libraqm, libraw, librsvg, libtiff, libwebp, libx11, libxext, libxml2, libzip, littlecms, openexr, openjpeg, pango, zlib
+Replaces: imagemagick-dev, imagemagick-x
+Description: Suite to create, edit, compose, or convert images in a variety of formats
+Filename: ./imagemagick_7.1.2.38-2_aarch64.deb
+Size: 7852664
+MD5sum: 946e049140dd3769d75fa79e27de07fe
+SHA1: 9d42f31579d5dc74e28c2ba56b62c2ef6602085f
+SHA256: fcce343291d362b0e170066457b455d056f1d4e4a622053f3432299a441aaa60
 
 Package: inotify-tools-static
 Architecture: aarch64
@@ -1503,6 +1546,62 @@ Size: 1128040
 MD5sum: ee368459808e1cca6ba34680ad116f4a
 SHA1: bceff747b4c0a5591e3442fcb898caa76eda6467
 SHA256: 139228a5c46de2ba10e370d6a2e8764d9f27d61284801be5db57af7f2457d1d2
+
+Package: vulkan-headers
+Architecture: all
+Installed-Size: 41916
+Maintainer: @termux
+Version: 1.4.372-1
+Homepage: https://github.com/KhronosGroup/Vulkan-Headers
+Description: Vulkan Header files and API registry
+Filename: ./vulkan-headers_1.4.372-1_all.deb
+Size: 1972536
+MD5sum: 4707518741df0b03d052896ec0606e80
+SHA1: 2d98564bd5f5494a776c46fca3a0fb51e83c6215
+SHA256: 8139e9ae283316d98a4e5b45b4459be587e31aa836143aed022eef82a7973c48
+
+Package: vulkan-loader-generic
+Architecture: aarch64
+Installed-Size: 660
+Maintainer: @termux
+Version: 1.4.372-1
+Homepage: https://github.com/KhronosGroup/Vulkan-Loader
+Conflicts: vulkan-loader-android
+Recommends: vulkan-icd
+Provides: vulkan-loader-android
+Description: Vulkan Loader
+Filename: ./vulkan-loader-generic_1.4.372-1_aarch64.deb
+Size: 145212
+MD5sum: 558de1f15fdb237c3df1a5d1805ac4ef
+SHA1: 491e8bb03413208b3dc38345ae9e97d03b346b8f
+SHA256: d7ef3db29ab68ad48cabf5170176d9f834e8f5b31145a41ea114326fc5a40232
+
+Package: vulkan-tools
+Architecture: aarch64
+Installed-Size: 2316
+Maintainer: @termux
+Version: 1.4.372-1
+Homepage: https://github.com/KhronosGroup/Vulkan-Tools
+Depends: libc++, libwayland, libx11, libxcb, vulkan-loader
+Description: Vulkan Tools and Utilities
+Filename: ./vulkan-tools_1.4.372-1_aarch64.deb
+Size: 417672
+MD5sum: a592cc427222228cf759cb6cad7a9518
+SHA1: e373598b410cc066fc7fb29867c215650b8df0ec
+SHA256: 0f740090ae599688a09da9f90757b0c0335c1af8d693bb407159d0c82c1d7dd5
+
+Package: vulkan-utility-libraries
+Architecture: aarch64
+Installed-Size: 8512
+Maintainer: @termux
+Version: 1.4.372-1
+Homepage: https://github.com/KhronosGroup/Vulkan-Utility-Libraries
+Description: Utility Libraries for Vulkan
+Filename: ./vulkan-utility-libraries_1.4.372-1_aarch64.deb
+Size: 647424
+MD5sum: 1e069c3de167b301436c67905c549183
+SHA1: f525ec27ada85c922d39dd1b5a26ef2939c62f87
+SHA256: b6a9cee7b193cba73839fbe9036ffe94d3c23eb61bbf076e2105549e4ab51e87
 
 Package: wasmtime
 Architecture: aarch64

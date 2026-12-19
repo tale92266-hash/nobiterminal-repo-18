@@ -864,6 +864,48 @@ MD5sum: 8c13660a3fa19d994c7a58c5d7322f1d
 SHA1: 4d81158d4cc4175a02949344a79619d77ee68c53
 SHA256: 3eb21c06ca014c7a053ce7afd1fa0536a9bec7332f443deffcdbe653f5c64928
 
+Package: liblog4cxx
+Architecture: aarch64
+Installed-Size: 3300
+Maintainer: @termux
+Version: 2.0.0-1
+Homepage: https://logging.apache.org/log4cxx/latest_stable/index.html
+Depends: apr, apr-util, libc++
+Description: A logging framework for C++ patterned after Apache log4j
+Filename: ./liblog4cxx_2.0.0-1_aarch64.deb
+Size: 543220
+MD5sum: 1ef18d1e73caa48f4abc3929830d337e
+SHA1: 8af49c68c3bcf3d0bbf6a3b95df744095c5cfccb
+SHA256: 0c139201b54356c4648250d2f94217846aa981c4853578bfd9d4cad5bd9e646e
+
+Package: libmediainfo-static
+Architecture: aarch64
+Installed-Size: 41604
+Maintainer: @termux
+Version: 26.12-1
+Homepage: https://mediaarea.net/en/MediaInfo
+Depends: libmediainfo (= 26.12-1)
+Description: Static libraries for libmediainfo
+Filename: ./libmediainfo-static_26.12-1_aarch64.deb
+Size: 5047416
+MD5sum: 0c1b417835b987edf7d4ff7de99f7a00
+SHA1: f36d8e96d533bd5866e7f147e55d2d1d127fdae9
+SHA256: 4f2a343e58bf9f84df7bde3c0c22800de8775c86cf463436606e35a5334c3d44
+
+Package: libmediainfo
+Architecture: aarch64
+Installed-Size: 11120
+Maintainer: @termux
+Version: 26.12-1
+Homepage: https://mediaarea.net/en/MediaInfo
+Depends: libc++, libcurl, libzen, zlib
+Description: Library for reading information from media files
+Filename: ./libmediainfo_26.12-1_aarch64.deb
+Size: 3047852
+MD5sum: 8f39dce565a80352956d3dc4d7e40942
+SHA1: 21cd1c93872abb31cb86f363d190041db87d5052
+SHA256: c9673c1ed170f4f5eb97a4546b9fb5233b595e45ff89d12c0006d7fb4609511b
+
 Package: libsoup3
 Architecture: aarch64
 Installed-Size: 1920
@@ -878,6 +920,62 @@ Size: 293388
 MD5sum: b2db006949d1ccda1b2bb31ff908f950
 SHA1: 952d1a89cb0d04dd0864793a3586975b7dfa92f5
 SHA256: cbe2010e2a7c23045c27da74106e382737557ec97e550392816c038ae20f54f7
+
+Package: libtorrent-static
+Architecture: aarch64
+Installed-Size: 61156
+Maintainer: Krishna Kanhaiya @kcubeterm
+Version: 0.16.30-1
+Homepage: https://github.com/rakshasa/rtorrent/wiki
+Depends: libtorrent (= 0.16.30-1)
+Description: Static libraries for libtorrent
+Filename: ./libtorrent-static_0.16.30-1_aarch64.deb
+Size: 7063208
+MD5sum: a681c3a8fb03d82d8b74199eef335b35
+SHA1: 0c636a14c0c5ecc8c6d54dd2796955015c6c091e
+SHA256: c5ddd19f73bcccf23aec3dd5658bab06fbd1e8f71a4f1169ae320b3bd6214426
+
+Package: libtorrent
+Architecture: aarch64
+Installed-Size: 2384
+Maintainer: Krishna Kanhaiya @kcubeterm
+Version: 0.16.30-1
+Homepage: https://github.com/rakshasa/rtorrent/wiki
+Depends: libandroid-spawn, libc++, libcurl, openssl, resolv-conf, zlib
+Description: Libtorrent BitTorrent library
+Filename: ./libtorrent_0.16.30-1_aarch64.deb
+Size: 513776
+MD5sum: d06e53fb96f5cdff1f74681bc9a06df4
+SHA1: 5519e05a2e022e201dbb709fc32f81f4b120bb32
+SHA256: fa0fa367da7b0a355cf3114c6a9b5ea23d16d151682f8afe98f72bb71c97bc19
+
+Package: libzen-static
+Architecture: aarch64
+Installed-Size: 1416
+Maintainer: @termux
+Version: 0.4.42-1
+Homepage: https://mediaarea.net/en/MediaInfo
+Depends: libzen (= 0.4.42-1)
+Description: Static libraries for libzen
+Filename: ./libzen-static_0.4.42-1_aarch64.deb
+Size: 155572
+MD5sum: 12db2ff9378a5019f2b97acdc5dc2b0a
+SHA1: 5ed63a74f76ae11dba92f7733bad78ccf42a6126
+SHA256: 28b2e2c34b5b44a4d7d460bd64c6c661dc37778b643501e0ccb30c7f696c0b5f
+
+Package: libzen
+Architecture: aarch64
+Installed-Size: 668
+Maintainer: @termux
+Version: 0.4.42-1
+Homepage: https://mediaarea.net/en/MediaInfo
+Depends: libandroid-support, libc++
+Description: ZenLib C++ utility library
+Filename: ./libzen_0.4.42-1_aarch64.deb
+Size: 123256
+MD5sum: 73ed85b3163763ecd00c782a2a49024c
+SHA1: fc8346372db973f207ab6da9c031398b6dbd0125
+SHA256: 7c61758c462772aef1783585811224bd2d6b8c6c1c6796373783ec24d78ac4f6
 
 Package: llama-cpp-backend-opencl
 Architecture: aarch64
@@ -1042,6 +1140,20 @@ Size: 8072784
 MD5sum: 0bc1eb47cd9609441d1cec3436dafd9e
 SHA1: 38f0213144bab62aaed2f719ca758d0d3ea752b0
 SHA256: 94de3c6e770b532cbefc26e0f361c51facb1da82bae89196488b4518b0d42f47
+
+Package: mediainfo
+Architecture: aarch64
+Installed-Size: 132
+Maintainer: @termux
+Version: 26.12-1
+Homepage: https://mediaarea.net/en/MediaInfo
+Depends: libandroid-support, libc++, libmediainfo, libzen
+Description: Command-line utility for reading information from media files
+Filename: ./mediainfo_26.12-1_aarch64.deb
+Size: 30000
+MD5sum: 3892dbfa9ddfdd8a40714be23b648ba9
+SHA1: d59848e7c104e9907753a4bc2aed4382d7cbd3a9
+SHA256: f7d2531dd5fd5b92813b91849973093bc93b6f7c174d0913e39abc6b324c368d
 
 Package: memcached
 Architecture: aarch64
@@ -1420,6 +1532,20 @@ Size: 27130800
 MD5sum: 9ff3bf2d2328f37696e36014f6fef009
 SHA1: 67e75e55ba9a142dfa13be2b5ef6464f33ba5ca2
 SHA256: 976160df81e73bf7b676aace4156a0e4162f3b00f9f3cff31fb8ef53694fa93b
+
+Package: rtorrent
+Architecture: aarch64
+Installed-Size: 2228
+Maintainer: @termux
+Version: 0.16.30-1
+Homepage: https://rakshasa.github.io/rtorrent/
+Depends: libandroid-spawn, libc++, libcurl, libtorrent, libxmlrpc, ncurses
+Description: Ncurses BitTorrent client based on libTorrent
+Filename: ./rtorrent_0.16.30-1_aarch64.deb
+Size: 455816
+MD5sum: fa0c95b07fcf7214578f796c77fbd59c
+SHA1: 954af3a39bec3147a6242e3a70a0a225c5ea8083
+SHA256: 4d79c3c4dfbd4ca0ba42c4f0b1015a173cd4f7a6fe7ff0ee6a6aa28bc0a7e3c1
 
 Package: ruff
 Architecture: aarch64
